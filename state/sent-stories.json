@@ -1,153 +1,6 @@
 [
   {
     "Tokens": [
-      "pakistan",
-      "sends",
-      "troops",
-      "saudi",
-      "arabia",
-      "boost",
-      "defences",
-      "against",
-      "houthis",
-      "defense",
-      "war",
-      "yemen",
-      "threaten",
-      "red",
-      "sea",
-      "ports"
-    ],
-    "SentAt": "2026-11-29T12:10:47.3786477+00:00"
-  },
-  {
-    "Tokens": [
-      "spain",
-      "election",
-      "could",
-      "bring",
-      "far",
-      "right",
-      "power",
-      "1st",
-      "time",
-      "decades",
-      "voting",
-      "put",
-      "first",
-      "since",
-      "franco",
-      "polls",
-      "open",
-      "see",
-      "enter",
-      "government"
-    ],
-    "SentAt": "2026-11-29T12:10:47.3787716+00:00"
-  },
-  {
-    "Tokens": [
-      "saudi",
-      "led",
-      "coalition",
-      "strikes",
-      "houthi",
-      "targets",
-      "yemen",
-      "forces",
-      "continue",
-      "trade"
-    ],
-    "SentAt": "2026-11-29T12:10:47.3787912+00:00"
-  },
-  {
-    "Tokens": [
-      "why",
-      "spain",
-      "election",
-      "so",
-      "important",
-      "upcoming",
-      "matters",
-      "world"
-    ],
-    "SentAt": "2026-11-29T12:10:47.3788066+00:00"
-  },
-  {
-    "Tokens": [
-      "somali",
-      "american",
-      "uber",
-      "driver",
-      "attacked",
-      "minneapolis",
-      "dies",
-      "injuries",
-      "alleged",
-      "hate",
-      "crime",
-      "has",
-      "died",
-      "cair"
-    ],
-    "SentAt": "2026-11-29T12:10:47.3788231+00:00"
-  },
-  {
-    "Tokens": [
-      "eight",
-      "european",
-      "countries",
-      "call",
-      "palestinian",
-      "authority",
-      "hold",
-      "elections",
-      "france",
-      "seven",
-      "other",
-      "early",
-      "2027"
-    ],
-    "SentAt": "2026-11-29T12:10:47.3788417+00:00"
-  },
-  {
-    "Tokens": [
-      "costa",
-      "rica",
-      "bars",
-      "un",
-      "special",
-      "rapporteur",
-      "entering",
-      "country",
-      "award",
-      "palestinian",
-      "territories"
-    ],
-    "SentAt": "2026-11-29T12:10:47.3788584+00:00"
-  },
-  {
-    "Tokens": [
-      "gaza",
-      "strike",
-      "kills",
-      "msf",
-      "guards",
-      "whom",
-      "israel",
-      "hamas",
-      "fighters",
-      "two",
-      "doctors",
-      "without",
-      "borders",
-      "staff",
-      "links"
-    ],
-    "SentAt": "2026-11-29T12:10:47.3788702+00:00"
-  },
-  {
-    "Tokens": [
       "kim",
       "jong",
       "un",
@@ -906,5 +759,162 @@
       "changes"
     ],
     "SentAt": "2026-12-05T12:14:46.129788+00:00"
+  },
+  {
+    "Tokens": [
+      "thousands",
+      "gather",
+      "bondi",
+      "beach",
+      "one",
+      "year",
+      "anniversary",
+      "terror",
+      "attack",
+      "crowds",
+      "mark",
+      "mass",
+      "shooting",
+      "very",
+      "difficult",
+      "jewish",
+      "australians",
+      "sydney",
+      "deadly",
+      "anti",
+      "semitic"
+    ],
+    "SentAt": "2026-12-06T12:12:01.9013344+00:00"
+  },
+  {
+    "Tokens": [
+      "us",
+      "military",
+      "executes",
+      "fort",
+      "hood",
+      "attacker",
+      "firing",
+      "squad",
+      "hegseth",
+      "calls",
+      "execution",
+      "justice",
+      "army",
+      "shooter",
+      "nidal",
+      "hasan",
+      "puts",
+      "death",
+      "first",
+      "time",
+      "since",
+      "1961",
+      "convicted"
+    ],
+    "SentAt": "2026-12-06T12:12:01.9014161+00:00"
+  },
+  {
+    "Tokens": [
+      "pakistan",
+      "gunmen",
+      "hostages",
+      "dead",
+      "mining",
+      "camp",
+      "attack",
+      "insurgents",
+      "kill",
+      "project",
+      "all",
+      "attackers",
+      "following"
+    ],
+    "SentAt": "2026-12-06T12:12:01.9014405+00:00"
+  },
+  {
+    "Tokens": [
+      "israel",
+      "eisenkot",
+      "makes",
+      "last",
+      "push",
+      "form",
+      "government",
+      "deadline",
+      "looms",
+      "races",
+      "sunday"
+    ],
+    "SentAt": "2026-12-06T12:12:01.9014486+00:00"
+  },
+  {
+    "Tokens": [
+      "france",
+      "le",
+      "pen",
+      "meet",
+      "italy",
+      "meloni",
+      "eyes",
+      "european",
+      "alliance",
+      "meets",
+      "eye",
+      "alliances",
+      "rome"
+    ],
+    "SentAt": "2026-12-06T12:12:01.9014675+00:00"
+  },
+  {
+    "Tokens": [
+      "three",
+      "foreigners",
+      "among",
+      "eight",
+      "killed",
+      "militant",
+      "attack",
+      "pakistan",
+      "mine",
+      "including",
+      "separatist",
+      "reko",
+      "diq"
+    ],
+    "SentAt": "2026-12-06T12:12:01.9014796+00:00"
+  },
+  {
+    "Tokens": [
+      "human",
+      "remains",
+      "found",
+      "shark",
+      "attacks",
+      "surfer",
+      "australia",
+      "dies",
+      "attack",
+      "eastern"
+    ],
+    "SentAt": "2026-12-06T12:12:01.9014866+00:00"
+  },
+  {
+    "Tokens": [
+      "israeli",
+      "ultra",
+      "orthodox",
+      "leaders",
+      "discuss",
+      "eisenkot",
+      "coalition",
+      "proposal",
+      "meet",
+      "talks",
+      "before",
+      "sunday",
+      "deadline"
+    ],
+    "SentAt": "2026-12-06T12:12:01.901499+00:00"
   }
 ]
