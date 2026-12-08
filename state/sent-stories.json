@@ -1,154 +1,6 @@
 [
   {
     "Tokens": [
-      "kim",
-      "jong",
-      "un",
-      "visit",
-      "china",
-      "state",
-      "media",
-      "will",
-      "set",
-      "up",
-      "trump",
-      "meeting",
-      "xi",
-      "jinping",
-      "invites",
-      "host",
-      "north",
-      "korea",
-      "korean",
-      "leader"
-    ],
-    "SentAt": "2026-11-30T13:58:46.5371503+00:00"
-  },
-  {
-    "Tokens": [
-      "spacex",
-      "rejects",
-      "report",
-      "starlink",
-      "used",
-      "iran",
-      "against",
-      "us",
-      "forces",
-      "denies",
-      "claim",
-      "attack",
-      "attacks",
-      "patently",
-      "false"
-    ],
-    "SentAt": "2026-11-30T13:58:46.5372071+00:00"
-  },
-  {
-    "Tokens": [
-      "israel",
-      "clears",
-      "stabilisation",
-      "force",
-      "enter",
-      "gaza",
-      "what",
-      "happens",
-      "next",
-      "initial",
-      "pilot",
-      "peacekeeping"
-    ],
-    "SentAt": "2026-11-30T13:58:46.5372457+00:00"
-  },
-  {
-    "Tokens": [
-      "pedro",
-      "sanchez",
-      "quits",
-      "spain",
-      "socialist",
-      "party",
-      "leader",
-      "pm",
-      "resigns",
-      "following",
-      "election",
-      "defeat",
-      "s\u00E1nchez",
-      "europe",
-      "live"
-    ],
-    "SentAt": "2026-11-30T13:58:46.5372649+00:00"
-  },
-  {
-    "Tokens": [
-      "police",
-      "rescue",
-      "two",
-      "kidnap",
-      "victims",
-      "arrest",
-      "kidnappers",
-      "nigeria"
-    ],
-    "SentAt": "2026-11-30T13:58:46.5372743+00:00"
-  },
-  {
-    "Tokens": [
-      "rodrigo",
-      "duterte",
-      "trial",
-      "begins",
-      "icc",
-      "killings",
-      "during",
-      "philippine",
-      "war",
-      "drugs",
-      "look",
-      "back"
-    ],
-    "SentAt": "2026-11-30T13:58:46.5372944+00:00"
-  },
-  {
-    "Tokens": [
-      "ex",
-      "philippines",
-      "president",
-      "pleads",
-      "not",
-      "guilty",
-      "crimes",
-      "against",
-      "humanity",
-      "philippine",
-      "duterte",
-      "icc",
-      "trial"
-    ],
-    "SentAt": "2026-11-30T13:58:46.5373022+00:00"
-  },
-  {
-    "Tokens": [
-      "ex",
-      "philippine",
-      "leader",
-      "duterte",
-      "pleads",
-      "not",
-      "guilty",
-      "icc",
-      "trial",
-      "goes",
-      "crimes",
-      "against",
-      "humanity"
-    ],
-    "SentAt": "2026-11-30T13:58:46.5373333+00:00"
-  },
-  {
-    "Tokens": [
       "israel",
       "committed",
       "war",
@@ -1076,5 +928,198 @@
       "nasdaq"
     ],
     "SentAt": "2026-12-07T13:49:20.2359546+00:00"
+  },
+  {
+    "Tokens": [
+      "far",
+      "right",
+      "party",
+      "govern",
+      "german",
+      "state",
+      "first",
+      "time",
+      "since",
+      "second",
+      "world",
+      "war",
+      "takes",
+      "power",
+      "two",
+      "afd",
+      "loses",
+      "vote",
+      "put",
+      "control",
+      "victory",
+      "marks",
+      "profound",
+      "turning",
+      "point",
+      "merz",
+      "europe",
+      "live",
+      "politician",
+      "elected",
+      "premier",
+      "1945",
+      "will",
+      "lead",
+      "nazi",
+      "era",
+      "updates",
+      "part",
+      "germany",
+      "1st",
+      "what",
+      "know",
+      "dark",
+      "day",
+      "democracy"
+    ],
+    "SentAt": "2026-12-08T14:40:31.23299+00:00"
+  },
+  {
+    "Tokens": [
+      "murderer",
+      "escapes",
+      "swapping",
+      "clothes",
+      "daughter",
+      "belgian",
+      "swaps",
+      "escape",
+      "prison",
+      "her",
+      "woman",
+      "teen"
+    ],
+    "SentAt": "2026-12-08T14:40:31.2330763+00:00"
+  },
+  {
+    "Tokens": [
+      "far",
+      "right",
+      "afd",
+      "ulrich",
+      "siegmund",
+      "elected",
+      "premier",
+      "germany",
+      "saxony",
+      "anhalt",
+      "took",
+      "power",
+      "plan",
+      "first",
+      "eastern",
+      "state",
+      "since",
+      "wwii",
+      "who",
+      "man",
+      "forefront",
+      "surge"
+    ],
+    "SentAt": "2026-12-08T14:40:31.2331134+00:00"
+  },
+  {
+    "Tokens": [
+      "vietnam",
+      "unveils",
+      "plans",
+      "trump",
+      "tower",
+      "tariffs",
+      "announced",
+      "86",
+      "storey",
+      "hanoi",
+      "making",
+      "city",
+      "tallest",
+      "skyscraper",
+      "seeking",
+      "trade",
+      "deal",
+      "919",
+      "million"
+    ],
+    "SentAt": "2026-12-08T14:40:31.2331358+00:00"
+  },
+  {
+    "Tokens": [
+      "alexandria",
+      "ocasio",
+      "cortez",
+      "run",
+      "senate",
+      "2028",
+      "she",
+      "will",
+      "chuck",
+      "schumer",
+      "seat",
+      "us",
+      "politics",
+      "live"
+    ],
+    "SentAt": "2026-12-08T14:40:31.2331522+00:00"
+  },
+  {
+    "Tokens": [
+      "pentagon",
+      "prepares",
+      "pull",
+      "troops",
+      "europe",
+      "halt",
+      "ukraine",
+      "aid",
+      "if",
+      "us",
+      "government",
+      "shuts",
+      "down",
+      "hegseth",
+      "prepared",
+      "support"
+    ],
+    "SentAt": "2026-12-08T14:40:31.2331628+00:00"
+  },
+  {
+    "Tokens": [
+      "germany",
+      "far",
+      "right",
+      "afd",
+      "wins",
+      "state",
+      "leadership",
+      "post",
+      "first",
+      "time",
+      "prepares",
+      "govern",
+      "resistance",
+      "growing"
+    ],
+    "SentAt": "2026-12-08T14:40:31.2331765+00:00"
+  },
+  {
+    "Tokens": [
+      "ethiopian",
+      "athlete",
+      "frehiwot",
+      "gesese",
+      "found",
+      "killed",
+      "home",
+      "ethiopia",
+      "husband",
+      "named",
+      "suspect"
+    ],
+    "SentAt": "2026-12-08T14:40:31.233189+00:00"
   }
 ]
