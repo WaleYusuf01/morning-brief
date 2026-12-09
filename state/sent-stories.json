@@ -1,138 +1,6 @@
 [
   {
     "Tokens": [
-      "israel",
-      "committed",
-      "war",
-      "crimes",
-      "lebanon",
-      "un",
-      "report",
-      "suggests",
-      "hezbollah",
-      "may",
-      "have",
-      "conflict",
-      "united",
-      "nations",
-      "accuses",
-      "committing",
-      "group",
-      "against",
-      "humanity",
-      "believes",
-      "likely",
-      "during",
-      "investigation"
-    ],
-    "SentAt": "2026-12-01T21:31:28.4520538+00:00"
-  },
-  {
-    "Tokens": [
-      "michael",
-      "caine",
-      "oscar",
-      "winning",
-      "british",
-      "actor",
-      "dies",
-      "aged",
-      "93",
-      "time",
-      "age",
-      "winner"
-    ],
-    "SentAt": "2026-12-01T21:31:28.4521675+00:00"
-  },
-  {
-    "Tokens": [
-      "why",
-      "modi",
-      "expanding",
-      "india",
-      "parliament",
-      "plan",
-      "supersize",
-      "heads",
-      "vote"
-    ],
-    "SentAt": "2026-12-01T21:31:28.4521793+00:00"
-  },
-  {
-    "Tokens": [
-      "china",
-      "rolls",
-      "out",
-      "red",
-      "carpet",
-      "north",
-      "korea",
-      "kim",
-      "jong",
-      "un",
-      "what",
-      "did",
-      "get",
-      "beijing"
-    ],
-    "SentAt": "2026-12-01T21:31:28.4521932+00:00"
-  },
-  {
-    "Tokens": [
-      "ford",
-      "end",
-      "car",
-      "production",
-      "germany",
-      "more",
-      "than",
-      "100",
-      "years",
-      "nearly",
-      "century"
-    ],
-    "SentAt": "2026-12-01T21:31:28.4522052+00:00"
-  },
-  {
-    "Tokens": [
-      "israeli",
-      "extremists",
-      "set",
-      "fire",
-      "west",
-      "bank",
-      "churches",
-      "us",
-      "envoy",
-      "condemns",
-      "disgusting",
-      "acts",
-      "attack"
-    ],
-    "SentAt": "2026-12-01T21:31:28.452214+00:00"
-  },
-  {
-    "Tokens": [
-      "houthi",
-      "strike",
-      "saudi",
-      "arabia",
-      "reportedly",
-      "kills",
-      "60",
-      "yemeni",
-      "soldiers",
-      "rebels",
-      "kill",
-      "missile",
-      "attack",
-      "near",
-      "border"
-    ],
-    "SentAt": "2026-12-01T21:31:28.4522252+00:00"
-  },
-  {
-    "Tokens": [
       "german",
       "embassy",
       "kyiv",
@@ -1121,5 +989,146 @@
       "suspect"
     ],
     "SentAt": "2026-12-08T14:40:31.233189+00:00"
+  },
+  {
+    "Tokens": [
+      "executive",
+      "linked",
+      "megaspeed",
+      "charged",
+      "diverting",
+      "nvidia",
+      "chips",
+      "worth",
+      "billions",
+      "china",
+      "tech",
+      "charges",
+      "helping",
+      "divert"
+    ],
+    "SentAt": "2026-12-09T17:00:31.3794393+00:00"
+  },
+  {
+    "Tokens": [
+      "young",
+      "girl",
+      "wounded",
+      "knife",
+      "attack",
+      "gets",
+      "top",
+      "award",
+      "bravery",
+      "receives",
+      "civilian",
+      "honor",
+      "southport"
+    ],
+    "SentAt": "2026-12-09T17:00:31.3795984+00:00"
+  },
+  {
+    "Tokens": [
+      "israel",
+      "eisenkot",
+      "expands",
+      "coalition",
+      "ahead",
+      "vote",
+      "deal",
+      "agreed",
+      "ultra",
+      "orthodox",
+      "party",
+      "set",
+      "oust",
+      "netanyahu",
+      "sealing"
+    ],
+    "SentAt": "2026-12-09T17:00:31.3796323+00:00"
+  },
+  {
+    "Tokens": [
+      "houthi",
+      "attack",
+      "riyadh",
+      "kingdom",
+      "tower",
+      "wounds",
+      "13",
+      "houthis",
+      "hit",
+      "saudi",
+      "arabia",
+      "landmark",
+      "latest"
+    ],
+    "SentAt": "2026-12-09T17:00:31.3796479+00:00"
+  },
+  {
+    "Tokens": [
+      "israel",
+      "knesset",
+      "repeals",
+      "netanyahu",
+      "backed",
+      "law",
+      "judicial",
+      "appointments",
+      "parliament",
+      "key",
+      "parts",
+      "overhaul"
+    ],
+    "SentAt": "2026-12-09T17:00:31.3796631+00:00"
+  },
+  {
+    "Tokens": [
+      "man",
+      "charged",
+      "spying",
+      "government",
+      "staff",
+      "iran",
+      "uk",
+      "foreign",
+      "office"
+    ],
+    "SentAt": "2026-12-09T17:00:31.3796775+00:00"
+  },
+  {
+    "Tokens": [
+      "hezbollah",
+      "supporters",
+      "block",
+      "roads",
+      "latest",
+      "protest",
+      "protests",
+      "lebanon",
+      "intensify",
+      "standoff",
+      "government"
+    ],
+    "SentAt": "2026-12-09T17:00:31.3796904+00:00"
+  },
+  {
+    "Tokens": [
+      "iran",
+      "highly",
+      "likely",
+      "behind",
+      "cyberattack",
+      "hitting",
+      "industrial",
+      "devices",
+      "uk",
+      "cyber",
+      "attack",
+      "firm",
+      "security",
+      "minister"
+    ],
+    "SentAt": "2026-12-09T17:00:31.3797076+00:00"
   }
 ]
