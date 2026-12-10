@@ -1,157 +1,6 @@
 [
   {
     "Tokens": [
-      "german",
-      "embassy",
-      "kyiv",
-      "damaged",
-      "25",
-      "killed",
-      "russian",
-      "attacks",
-      "across",
-      "ukraine",
-      "officials",
-      "say",
-      "ukrainian",
-      "opera",
-      "house",
-      "strikes",
-      "kill",
-      "least",
-      "two",
-      "dozen",
-      "damage"
-    ],
-    "SentAt": "2026-12-03T02:38:53.7130857+00:00"
-  },
-  {
-    "Tokens": [
-      "rubio",
-      "warns",
-      "ukraine",
-      "war",
-      "risks",
-      "spreading",
-      "other",
-      "countries",
-      "could",
-      "spread",
-      "how",
-      "nato",
-      "drawn",
-      "russia",
-      "metastasize"
-    ],
-    "SentAt": "2026-12-03T02:38:53.7132477+00:00"
-  },
-  {
-    "Tokens": [
-      "us",
-      "appeals",
-      "court",
-      "clears",
-      "way",
-      "nidal",
-      "hasan",
-      "execution",
-      "fort",
-      "hood",
-      "shooter",
-      "firing",
-      "squad"
-    ],
-    "SentAt": "2026-12-03T02:38:53.7133409+00:00"
-  },
-  {
-    "Tokens": [
-      "us",
-      "supreme",
-      "court",
-      "divided",
-      "bans",
-      "assault",
-      "style",
-      "rifles",
-      "used",
-      "many",
-      "mass",
-      "shootings",
-      "weighs",
-      "challenge",
-      "ar",
-      "15"
-    ],
-    "SentAt": "2026-12-03T02:38:53.7133774+00:00"
-  },
-  {
-    "Tokens": [
-      "lebanon",
-      "extradites",
-      "syrian",
-      "general",
-      "france",
-      "2013",
-      "chemical",
-      "attacks",
-      "ex",
-      "accused",
-      "weapons",
-      "use",
-      "held"
-    ],
-    "SentAt": "2026-12-03T02:38:53.7133973+00:00"
-  },
-  {
-    "Tokens": [
-      "jensen",
-      "huang",
-      "jokes",
-      "stage",
-      "he",
-      "surprises",
-      "nvidia",
-      "conference",
-      "about",
-      "ouster",
-      "surprise",
-      "appearance"
-    ],
-    "SentAt": "2026-12-03T02:38:53.7134205+00:00"
-  },
-  {
-    "Tokens": [
-      "confusion",
-      "hundreds",
-      "feared",
-      "dead",
-      "boat",
-      "incident",
-      "off",
-      "mauritania",
-      "100",
-      "migrant"
-    ],
-    "SentAt": "2026-12-03T02:38:53.7134396+00:00"
-  },
-  {
-    "Tokens": [
-      "paraguay",
-      "ex",
-      "first",
-      "lady",
-      "charged",
-      "money",
-      "laundering",
-      "ueno",
-      "bank",
-      "collapse",
-      "former"
-    ],
-    "SentAt": "2026-12-03T02:38:53.7134623+00:00"
-  },
-  {
-    "Tokens": [
       "exiled",
       "opposition",
       "leader",
@@ -1130,5 +979,159 @@
       "minister"
     ],
     "SentAt": "2026-12-09T17:00:31.3797076+00:00"
+  },
+  {
+    "Tokens": [
+      "colombian",
+      "president",
+      "his",
+      "helicopter",
+      "targeted",
+      "drone",
+      "attack",
+      "killed",
+      "woman",
+      "chopper",
+      "strike",
+      "colombia",
+      "he"
+    ],
+    "SentAt": "2026-12-10T18:33:24.4784477+00:00"
+  },
+  {
+    "Tokens": [
+      "navi",
+      "pillay",
+      "receives",
+      "2026",
+      "nobel",
+      "peace",
+      "prize",
+      "human",
+      "rights",
+      "work",
+      "laureate",
+      "condemns",
+      "sanctions",
+      "replay",
+      "african",
+      "judge",
+      "oslo"
+    ],
+    "SentAt": "2026-12-10T18:33:24.4785406+00:00"
+  },
+  {
+    "Tokens": [
+      "what",
+      "can",
+      "germany",
+      "far",
+      "right",
+      "afd",
+      "do",
+      "power",
+      "east",
+      "now",
+      "has",
+      "state",
+      "government",
+      "next",
+      "win",
+      "rattles",
+      "europe"
+    ],
+    "SentAt": "2026-12-10T18:33:24.4785677+00:00"
+  },
+  {
+    "Tokens": [
+      "gap",
+      "being",
+      "filled",
+      "canada",
+      "carney",
+      "launch",
+      "foreign",
+      "spy",
+      "service",
+      "will",
+      "create",
+      "first",
+      "agency"
+    ],
+    "SentAt": "2026-12-10T18:33:24.4785875+00:00"
+  },
+  {
+    "Tokens": [
+      "read",
+      "gadi",
+      "eisenkot",
+      "speech",
+      "israel",
+      "parliament",
+      "who",
+      "proposed",
+      "government"
+    ],
+    "SentAt": "2026-12-10T18:33:24.4785995+00:00"
+  },
+  {
+    "Tokens": [
+      "eisenkot",
+      "pledges",
+      "heal",
+      "wounds",
+      "israel",
+      "vote",
+      "government",
+      "could",
+      "oust",
+      "netanyahu",
+      "live",
+      "updates",
+      "makes",
+      "case",
+      "parliament",
+      "before"
+    ],
+    "SentAt": "2026-12-10T18:33:24.4786641+00:00"
+  },
+  {
+    "Tokens": [
+      "putin",
+      "touts",
+      "nuclear",
+      "arsenal",
+      "during",
+      "marathon",
+      "year",
+      "end",
+      "press",
+      "conference",
+      "boasts",
+      "about",
+      "russia",
+      "position",
+      "ukraine",
+      "news"
+    ],
+    "SentAt": "2026-12-10T18:33:24.4786843+00:00"
+  },
+  {
+    "Tokens": [
+      "ginette",
+      "kolinka",
+      "prominent",
+      "french",
+      "holocaust",
+      "survivor",
+      "dies",
+      "101",
+      "france",
+      "among",
+      "last",
+      "auschwitz",
+      "survivors"
+    ],
+    "SentAt": "2026-12-10T18:33:24.4786953+00:00"
   }
 ]
