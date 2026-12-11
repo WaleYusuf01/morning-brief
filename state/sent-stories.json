@@ -1,169 +1,6 @@
 [
   {
     "Tokens": [
-      "exiled",
-      "opposition",
-      "leader",
-      "edmundo",
-      "gonz\u00E1lez",
-      "returns",
-      "venezuela",
-      "rapturous",
-      "scenes",
-      "exile",
-      "winner",
-      "2024",
-      "presidential",
-      "vote",
-      "home",
-      "figure",
-      "urrutia"
-    ],
-    "SentAt": "2026-12-04T04:32:56.2029293+00:00"
-  },
-  {
-    "Tokens": [
-      "norway",
-      "ousts",
-      "nobel",
-      "peace",
-      "prize",
-      "chair",
-      "rare",
-      "move",
-      "ruling",
-      "party",
-      "chief",
-      "unprecedented",
-      "governing",
-      "committee"
-    ],
-    "SentAt": "2026-12-04T04:32:56.2030828+00:00"
-  },
-  {
-    "Tokens": [
-      "elizabeth",
-      "warren",
-      "jensen",
-      "huang",
-      "lied",
-      "congress",
-      "felony",
-      "senators",
-      "grill",
-      "nvidia",
-      "ceo",
-      "happened",
-      "replay",
-      "testifies",
-      "before",
-      "us"
-    ],
-    "SentAt": "2026-12-04T04:32:56.2031074+00:00"
-  },
-  {
-    "Tokens": [
-      "australian",
-      "grocery",
-      "giant",
-      "woolworths",
-      "misled",
-      "customers",
-      "fake",
-      "discounts",
-      "court",
-      "rules",
-      "shoppers",
-      "promoting",
-      "illusory",
-      "federal",
-      "finds"
-    ],
-    "SentAt": "2026-12-04T04:32:56.2031253+00:00"
-  },
-  {
-    "Tokens": [
-      "jensen",
-      "huang",
-      "ai",
-      "chips",
-      "smuggled",
-      "china",
-      "bruising",
-      "senate",
-      "hearing",
-      "what",
-      "we",
-      "learned",
-      "tense",
-      "nvidia",
-      "scandal",
-      "ceo",
-      "questioned"
-    ],
-    "SentAt": "2026-12-04T04:32:56.2031431+00:00"
-  },
-  {
-    "Tokens": [
-      "russia",
-      "strikes",
-      "shopping",
-      "centre",
-      "wave",
-      "deadly",
-      "attacks",
-      "causes",
-      "chaos",
-      "kyiv",
-      "bombs",
-      "third",
-      "consecutive",
-      "day"
-    ],
-    "SentAt": "2026-12-04T04:32:56.2031626+00:00"
-  },
-  {
-    "Tokens": [
-      "report",
-      "finds",
-      "illicit",
-      "groups",
-      "expanding",
-      "their",
-      "reach",
-      "across",
-      "brazilian",
-      "amazon",
-      "criminal",
-      "drug",
-      "strengthening",
-      "hold"
-    ],
-    "SentAt": "2026-12-04T04:32:56.2031774+00:00"
-  },
-  {
-    "Tokens": [
-      "why",
-      "russia",
-      "making",
-      "big",
-      "deal",
-      "fake",
-      "burnham",
-      "macron",
-      "call",
-      "crude",
-      "forgery",
-      "summons",
-      "uk",
-      "french",
-      "ambassadors",
-      "ukraine"
-    ],
-    "SentAt": "2026-12-04T04:32:56.2031893+00:00"
-  },
-  {
-    "Tokens": [
       "pilot",
       "rescued",
       "us",
@@ -1133,5 +970,137 @@
       "survivors"
     ],
     "SentAt": "2026-12-10T18:33:24.4786953+00:00"
+  },
+  {
+    "Tokens": [
+      "scene",
+      "kyiv",
+      "car",
+      "bomb",
+      "attack",
+      "killed",
+      "ukrainian",
+      "military",
+      "chiefs",
+      "al",
+      "jazeera",
+      "reports",
+      "suspected",
+      "general",
+      "among",
+      "people",
+      "explosion",
+      "first",
+      "unnerves",
+      "ukraine",
+      "capital"
+    ],
+    "SentAt": "2026-12-11T19:50:18.4286072+00:00"
+  },
+  {
+    "Tokens": [
+      "buyer",
+      "princess",
+      "diana",
+      "8m",
+      "revenge",
+      "dress",
+      "revealed",
+      "iconic",
+      "sold",
+      "nearly",
+      "million",
+      "auction"
+    ],
+    "SentAt": "2026-12-11T19:50:18.4286643+00:00"
+  },
+  {
+    "Tokens": [
+      "guggenheim",
+      "abu",
+      "dhabi",
+      "opens",
+      "casting",
+      "light",
+      "global",
+      "pop",
+      "art",
+      "more",
+      "than",
+      "landmark"
+    ],
+    "SentAt": "2026-12-11T19:50:18.4286734+00:00"
+  },
+  {
+    "Tokens": [
+      "what",
+      "know",
+      "about",
+      "us",
+      "ban",
+      "popular",
+      "hemp",
+      "products",
+      "blockade",
+      "cuba"
+    ],
+    "SentAt": "2026-12-11T19:50:18.4286841+00:00"
+  },
+  {
+    "Tokens": [
+      "russian",
+      "strikes",
+      "zaporizhzhia",
+      "buses",
+      "kill",
+      "25",
+      "ukrainian",
+      "general",
+      "killed",
+      "kyiv",
+      "happened",
+      "war",
+      "ukraine",
+      "insane",
+      "savage",
+      "least"
+    ],
+    "SentAt": "2026-12-11T19:50:18.4286997+00:00"
+  },
+  {
+    "Tokens": [
+      "dr",
+      "congo",
+      "ebola",
+      "cases",
+      "top",
+      "13",
+      "000",
+      "insecurity",
+      "plagues",
+      "affected",
+      "areas",
+      "kinshasa",
+      "worst",
+      "outbreak",
+      "surpasses",
+      "confirmed"
+    ],
+    "SentAt": "2026-12-11T19:50:18.4287102+00:00"
+  },
+  {
+    "Tokens": [
+      "era",
+      "israel",
+      "netanyahu",
+      "ousted",
+      "prime",
+      "minister",
+      "gadi",
+      "eisenkot",
+      "replaces",
+      "benjamin"
+    ],
+    "SentAt": "2026-12-11T19:50:18.4287214+00:00"
   }
 ]
