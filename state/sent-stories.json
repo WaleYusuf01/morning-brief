@@ -1,173 +1,6 @@
 [
   {
     "Tokens": [
-      "pilot",
-      "rescued",
-      "us",
-      "fighter",
-      "jet",
-      "downed",
-      "strait",
-      "hormuz",
-      "16",
-      "near",
-      "crashing",
-      "uncertainty",
-      "around",
-      "cause",
-      "live"
-    ],
-    "SentAt": "2026-12-05T12:14:46.1294933+00:00"
-  },
-  {
-    "Tokens": [
-      "trump",
-      "names",
-      "mike",
-      "waltz",
-      "white",
-      "house",
-      "press",
-      "secretary",
-      "signalgate",
-      "who",
-      "spokesman",
-      "un",
-      "envoy",
-      "picks",
-      "next",
-      "appoints",
-      "ambassador"
-    ],
-    "SentAt": "2026-12-05T12:14:46.1296198+00:00"
-  },
-  {
-    "Tokens": [
-      "highway",
-      "tunnel",
-      "fire",
-      "china",
-      "kills",
-      "26",
-      "state",
-      "media",
-      "reports",
-      "truck",
-      "driver",
-      "arrested",
-      "traffic",
-      "people",
-      "killed",
-      "road"
-    ],
-    "SentAt": "2026-12-05T12:14:46.1296466+00:00"
-  },
-  {
-    "Tokens": [
-      "five",
-      "killed",
-      "foreign",
-      "nationals",
-      "held",
-      "hostage",
-      "pakistan",
-      "mine",
-      "attack",
-      "hostages",
-      "seized",
-      "militant",
-      "pakistani",
-      "official",
-      "balochistan",
-      "camp",
-      "many"
-    ],
-    "SentAt": "2026-12-05T12:14:46.1296659+00:00"
-  },
-  {
-    "Tokens": [
-      "trump",
-      "claims",
-      "cuba",
-      "will",
-      "soon",
-      "free",
-      "plane",
-      "drops",
-      "leaflets",
-      "havana",
-      "small",
-      "calling",
-      "overthrow",
-      "government",
-      "mashed",
-      "potatoes",
-      "independence"
-    ],
-    "SentAt": "2026-12-05T12:14:46.129736+00:00"
-  },
-  {
-    "Tokens": [
-      "five",
-      "killed",
-      "explosion",
-      "russian",
-      "nuclear",
-      "centre",
-      "officials",
-      "say",
-      "fire",
-      "research",
-      "facility",
-      "kills",
-      "blast",
-      "top",
-      "weapons",
-      "center"
-    ],
-    "SentAt": "2026-12-05T12:14:46.1297603+00:00"
-  },
-  {
-    "Tokens": [
-      "gambia",
-      "conducts",
-      "presidential",
-      "election",
-      "adama",
-      "barrow",
-      "seeks",
-      "third",
-      "term",
-      "voters",
-      "weigh",
-      "blackouts",
-      "high",
-      "prices"
-    ],
-    "SentAt": "2026-12-05T12:14:46.1297701+00:00"
-  },
-  {
-    "Tokens": [
-      "ethiopia",
-      "pm",
-      "abiy",
-      "ahmed",
-      "set",
-      "become",
-      "president",
-      "major",
-      "constitutional",
-      "change",
-      "lawmakers",
-      "back",
-      "east",
-      "africa",
-      "changes"
-    ],
-    "SentAt": "2026-12-05T12:14:46.129788+00:00"
-  },
-  {
-    "Tokens": [
       "thousands",
       "gather",
       "bondi",
@@ -1102,5 +935,139 @@
       "benjamin"
     ],
     "SentAt": "2026-12-11T19:50:18.4287214+00:00"
+  },
+  {
+    "Tokens": [
+      "least",
+      "11",
+      "dead",
+      "more",
+      "than",
+      "700",
+      "injured",
+      "explosives",
+      "factory",
+      "blast",
+      "huge",
+      "serbian",
+      "kills",
+      "people",
+      "injures",
+      "massive",
+      "injuring"
+    ],
+    "SentAt": "2026-12-12T18:32:22.4417961+00:00"
+  },
+  {
+    "Tokens": [
+      "gaza",
+      "doctors",
+      "save",
+      "baby",
+      "delivered",
+      "mother",
+      "killed",
+      "israeli",
+      "air",
+      "strike",
+      "deliver",
+      "kills",
+      "pregnant",
+      "alive",
+      "his",
+      "parents",
+      "womb",
+      "airstrike"
+    ],
+    "SentAt": "2026-12-12T18:32:22.4419109+00:00"
+  },
+  {
+    "Tokens": [
+      "catalan",
+      "separatist",
+      "leader",
+      "returns",
+      "spain",
+      "nine",
+      "years",
+      "exile",
+      "puigdemont",
+      "self",
+      "imposed",
+      "carles",
+      "nearly",
+      "decade"
+    ],
+    "SentAt": "2026-12-12T18:32:22.4419355+00:00"
+  },
+  {
+    "Tokens": [
+      "belgium",
+      "prime",
+      "minister",
+      "resigns",
+      "failed",
+      "budget",
+      "negotiations",
+      "belgian",
+      "woes",
+      "topple",
+      "government"
+    ],
+    "SentAt": "2026-12-12T18:32:22.4419504+00:00"
+  },
+  {
+    "Tokens": [
+      "fans",
+      "mourn",
+      "punch",
+      "lonely",
+      "monkey",
+      "who",
+      "died",
+      "japan",
+      "zoo",
+      "internet",
+      "favorite",
+      "baby",
+      "dies"
+    ],
+    "SentAt": "2026-12-12T18:32:22.441961+00:00"
+  },
+  {
+    "Tokens": [
+      "serbia",
+      "factory",
+      "blast",
+      "what",
+      "we",
+      "know",
+      "about",
+      "disaster",
+      "implications",
+      "serbian",
+      "devastating",
+      "entire",
+      "town"
+    ],
+    "SentAt": "2026-12-12T18:32:22.4419833+00:00"
+  },
+  {
+    "Tokens": [
+      "russian",
+      "car",
+      "bomb",
+      "attack",
+      "kills",
+      "civilians",
+      "military",
+      "leaders",
+      "ukraine",
+      "first",
+      "kyiv",
+      "unnerves",
+      "capital"
+    ],
+    "SentAt": "2026-12-12T18:32:22.4420348+00:00"
   }
 ]
