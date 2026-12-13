@@ -1,163 +1,6 @@
 [
   {
     "Tokens": [
-      "thousands",
-      "gather",
-      "bondi",
-      "beach",
-      "one",
-      "year",
-      "anniversary",
-      "terror",
-      "attack",
-      "crowds",
-      "mark",
-      "mass",
-      "shooting",
-      "very",
-      "difficult",
-      "jewish",
-      "australians",
-      "sydney",
-      "deadly",
-      "anti",
-      "semitic"
-    ],
-    "SentAt": "2026-12-06T12:12:01.9013344+00:00"
-  },
-  {
-    "Tokens": [
-      "us",
-      "military",
-      "executes",
-      "fort",
-      "hood",
-      "attacker",
-      "firing",
-      "squad",
-      "hegseth",
-      "calls",
-      "execution",
-      "justice",
-      "army",
-      "shooter",
-      "nidal",
-      "hasan",
-      "puts",
-      "death",
-      "first",
-      "time",
-      "since",
-      "1961",
-      "convicted"
-    ],
-    "SentAt": "2026-12-06T12:12:01.9014161+00:00"
-  },
-  {
-    "Tokens": [
-      "pakistan",
-      "gunmen",
-      "hostages",
-      "dead",
-      "mining",
-      "camp",
-      "attack",
-      "insurgents",
-      "kill",
-      "project",
-      "all",
-      "attackers",
-      "following"
-    ],
-    "SentAt": "2026-12-06T12:12:01.9014405+00:00"
-  },
-  {
-    "Tokens": [
-      "israel",
-      "eisenkot",
-      "makes",
-      "last",
-      "push",
-      "form",
-      "government",
-      "deadline",
-      "looms",
-      "races",
-      "sunday"
-    ],
-    "SentAt": "2026-12-06T12:12:01.9014486+00:00"
-  },
-  {
-    "Tokens": [
-      "france",
-      "le",
-      "pen",
-      "meet",
-      "italy",
-      "meloni",
-      "eyes",
-      "european",
-      "alliance",
-      "meets",
-      "eye",
-      "alliances",
-      "rome"
-    ],
-    "SentAt": "2026-12-06T12:12:01.9014675+00:00"
-  },
-  {
-    "Tokens": [
-      "three",
-      "foreigners",
-      "among",
-      "eight",
-      "killed",
-      "militant",
-      "attack",
-      "pakistan",
-      "mine",
-      "including",
-      "separatist",
-      "reko",
-      "diq"
-    ],
-    "SentAt": "2026-12-06T12:12:01.9014796+00:00"
-  },
-  {
-    "Tokens": [
-      "human",
-      "remains",
-      "found",
-      "shark",
-      "attacks",
-      "surfer",
-      "australia",
-      "dies",
-      "attack",
-      "eastern"
-    ],
-    "SentAt": "2026-12-06T12:12:01.9014866+00:00"
-  },
-  {
-    "Tokens": [
-      "israeli",
-      "ultra",
-      "orthodox",
-      "leaders",
-      "discuss",
-      "eisenkot",
-      "coalition",
-      "proposal",
-      "meet",
-      "talks",
-      "before",
-      "sunday",
-      "deadline"
-    ],
-    "SentAt": "2026-12-06T12:12:01.901499+00:00"
-  },
-  {
-    "Tokens": [
       "search",
       "malaysia",
       "airlines",
@@ -1069,5 +912,143 @@
       "capital"
     ],
     "SentAt": "2026-12-12T18:32:22.4420348+00:00"
+  },
+  {
+    "Tokens": [
+      "three",
+      "days",
+      "mourning",
+      "begin",
+      "deadly",
+      "blast",
+      "serbia",
+      "explosives",
+      "factory",
+      "what",
+      "we",
+      "know",
+      "about",
+      "begins",
+      "death",
+      "toll",
+      "rises",
+      "13",
+      "seeks",
+      "causes",
+      "happened",
+      "national",
+      "plant"
+    ],
+    "SentAt": "2026-12-13T18:00:35.352389+00:00"
+  },
+  {
+    "Tokens": [
+      "israel",
+      "eisenkot",
+      "establish",
+      "inquiry",
+      "october",
+      "attack",
+      "failures",
+      "vows",
+      "oct",
+      "security",
+      "probe"
+    ],
+    "SentAt": "2026-12-13T18:00:35.3524975+00:00"
+  },
+  {
+    "Tokens": [
+      "india",
+      "canada",
+      "strike",
+      "landmark",
+      "trade",
+      "deal",
+      "years",
+      "tensions",
+      "reach",
+      "sweeping"
+    ],
+    "SentAt": "2026-12-13T18:00:35.3525156+00:00"
+  },
+  {
+    "Tokens": [
+      "pope",
+      "announces",
+      "cardinals",
+      "including",
+      "archbishop",
+      "york",
+      "leo",
+      "his",
+      "first",
+      "paris"
+    ],
+    "SentAt": "2026-12-13T18:00:35.3525272+00:00"
+  },
+  {
+    "Tokens": [
+      "why",
+      "japan",
+      "male",
+      "only",
+      "royal",
+      "succession",
+      "rules",
+      "sparking",
+      "protests",
+      "debate"
+    ],
+    "SentAt": "2026-12-13T18:00:35.3525416+00:00"
+  },
+  {
+    "Tokens": [
+      "man",
+      "eater",
+      "tiger",
+      "captured",
+      "india",
+      "day",
+      "search",
+      "escaped",
+      "ending",
+      "frantic",
+      "weeklong"
+    ],
+    "SentAt": "2026-12-13T18:00:35.3525514+00:00"
+  },
+  {
+    "Tokens": [
+      "protest",
+      "against",
+      "israel",
+      "government",
+      "leads",
+      "arrests",
+      "thousands",
+      "heed",
+      "netanyahu",
+      "call"
+    ],
+    "SentAt": "2026-12-13T18:00:35.352564+00:00"
+  },
+  {
+    "Tokens": [
+      "republicans",
+      "win",
+      "last",
+      "two",
+      "house",
+      "seats",
+      "midterms",
+      "following",
+      "louisiana",
+      "runoffs",
+      "final",
+      "us",
+      "congress"
+    ],
+    "SentAt": "2026-12-13T18:00:35.3525727+00:00"
   }
 ]
