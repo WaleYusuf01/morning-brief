@@ -1,199 +1,6 @@
 [
   {
     "Tokens": [
-      "far",
-      "right",
-      "party",
-      "govern",
-      "german",
-      "state",
-      "first",
-      "time",
-      "since",
-      "second",
-      "world",
-      "war",
-      "takes",
-      "power",
-      "two",
-      "afd",
-      "loses",
-      "vote",
-      "put",
-      "control",
-      "victory",
-      "marks",
-      "profound",
-      "turning",
-      "point",
-      "merz",
-      "europe",
-      "live",
-      "politician",
-      "elected",
-      "premier",
-      "1945",
-      "will",
-      "lead",
-      "nazi",
-      "era",
-      "updates",
-      "part",
-      "germany",
-      "1st",
-      "what",
-      "know",
-      "dark",
-      "day",
-      "democracy"
-    ],
-    "SentAt": "2026-12-08T14:40:31.23299+00:00"
-  },
-  {
-    "Tokens": [
-      "murderer",
-      "escapes",
-      "swapping",
-      "clothes",
-      "daughter",
-      "belgian",
-      "swaps",
-      "escape",
-      "prison",
-      "her",
-      "woman",
-      "teen"
-    ],
-    "SentAt": "2026-12-08T14:40:31.2330763+00:00"
-  },
-  {
-    "Tokens": [
-      "far",
-      "right",
-      "afd",
-      "ulrich",
-      "siegmund",
-      "elected",
-      "premier",
-      "germany",
-      "saxony",
-      "anhalt",
-      "took",
-      "power",
-      "plan",
-      "first",
-      "eastern",
-      "state",
-      "since",
-      "wwii",
-      "who",
-      "man",
-      "forefront",
-      "surge"
-    ],
-    "SentAt": "2026-12-08T14:40:31.2331134+00:00"
-  },
-  {
-    "Tokens": [
-      "vietnam",
-      "unveils",
-      "plans",
-      "trump",
-      "tower",
-      "tariffs",
-      "announced",
-      "86",
-      "storey",
-      "hanoi",
-      "making",
-      "city",
-      "tallest",
-      "skyscraper",
-      "seeking",
-      "trade",
-      "deal",
-      "919",
-      "million"
-    ],
-    "SentAt": "2026-12-08T14:40:31.2331358+00:00"
-  },
-  {
-    "Tokens": [
-      "alexandria",
-      "ocasio",
-      "cortez",
-      "run",
-      "senate",
-      "2028",
-      "she",
-      "will",
-      "chuck",
-      "schumer",
-      "seat",
-      "us",
-      "politics",
-      "live"
-    ],
-    "SentAt": "2026-12-08T14:40:31.2331522+00:00"
-  },
-  {
-    "Tokens": [
-      "pentagon",
-      "prepares",
-      "pull",
-      "troops",
-      "europe",
-      "halt",
-      "ukraine",
-      "aid",
-      "if",
-      "us",
-      "government",
-      "shuts",
-      "down",
-      "hegseth",
-      "prepared",
-      "support"
-    ],
-    "SentAt": "2026-12-08T14:40:31.2331628+00:00"
-  },
-  {
-    "Tokens": [
-      "germany",
-      "far",
-      "right",
-      "afd",
-      "wins",
-      "state",
-      "leadership",
-      "post",
-      "first",
-      "time",
-      "prepares",
-      "govern",
-      "resistance",
-      "growing"
-    ],
-    "SentAt": "2026-12-08T14:40:31.2331765+00:00"
-  },
-  {
-    "Tokens": [
-      "ethiopian",
-      "athlete",
-      "frehiwot",
-      "gesese",
-      "found",
-      "killed",
-      "home",
-      "ethiopia",
-      "husband",
-      "named",
-      "suspect"
-    ],
-    "SentAt": "2026-12-08T14:40:31.233189+00:00"
-  },
-  {
-    "Tokens": [
       "executive",
       "linked",
       "megaspeed",
@@ -1038,5 +845,137 @@
       "persist"
     ],
     "SentAt": "2026-12-14T19:39:01.7038659+00:00"
+  },
+  {
+    "Tokens": [
+      "russia",
+      "ukraine",
+      "begin",
+      "largest",
+      "prisoner",
+      "exchange",
+      "war",
+      "free",
+      "000",
+      "prisoners",
+      "conduct",
+      "swap",
+      "begins",
+      "between"
+    ],
+    "SentAt": "2026-12-15T23:26:47.0440805+00:00"
+  },
+  {
+    "Tokens": [
+      "venezuela",
+      "pardons",
+      "more",
+      "than",
+      "000",
+      "people",
+      "detained",
+      "political",
+      "protests",
+      "announces",
+      "presidential",
+      "pardon",
+      "prisoners",
+      "including"
+    ],
+    "SentAt": "2026-12-15T23:26:47.0441869+00:00"
+  },
+  {
+    "Tokens": [
+      "trump",
+      "he",
+      "will",
+      "discuss",
+      "possible",
+      "ai",
+      "guardrails",
+      "xi",
+      "touts",
+      "respected",
+      "us",
+      "closing",
+      "g20",
+      "remarks",
+      "live",
+      "updates",
+      "dinner"
+    ],
+    "SentAt": "2026-12-15T23:26:47.0442573+00:00"
+  },
+  {
+    "Tokens": [
+      "trump",
+      "host",
+      "israeli",
+      "prime",
+      "minister",
+      "gadi",
+      "eisenkot",
+      "how",
+      "navigated",
+      "intrigue",
+      "deception",
+      "become",
+      "israel"
+    ],
+    "SentAt": "2026-12-15T23:26:47.0442754+00:00"
+  },
+  {
+    "Tokens": [
+      "un",
+      "decries",
+      "haiti",
+      "raids",
+      "killed",
+      "nearly",
+      "300",
+      "people",
+      "rights",
+      "chief",
+      "death",
+      "toll",
+      "anti",
+      "gang",
+      "drive"
+    ],
+    "SentAt": "2026-12-15T23:26:47.0442946+00:00"
+  },
+  {
+    "Tokens": [
+      "toxic",
+      "gas",
+      "stalls",
+      "rescue",
+      "50",
+      "miners",
+      "trapped",
+      "india",
+      "coal",
+      "mine",
+      "teams",
+      "race",
+      "least",
+      "coalmine",
+      "blast"
+    ],
+    "SentAt": "2026-12-15T23:26:47.0443154+00:00"
+  },
+  {
+    "Tokens": [
+      "european",
+      "leaders",
+      "criticize",
+      "putin",
+      "g20",
+      "ukraine",
+      "war",
+      "confront",
+      "summit"
+    ],
+    "SentAt": "2026-12-15T23:26:47.0443271+00:00"
   }
 ]
