@@ -1,147 +1,6 @@
 [
   {
     "Tokens": [
-      "executive",
-      "linked",
-      "megaspeed",
-      "charged",
-      "diverting",
-      "nvidia",
-      "chips",
-      "worth",
-      "billions",
-      "china",
-      "tech",
-      "charges",
-      "helping",
-      "divert"
-    ],
-    "SentAt": "2026-12-09T17:00:31.3794393+00:00"
-  },
-  {
-    "Tokens": [
-      "young",
-      "girl",
-      "wounded",
-      "knife",
-      "attack",
-      "gets",
-      "top",
-      "award",
-      "bravery",
-      "receives",
-      "civilian",
-      "honor",
-      "southport"
-    ],
-    "SentAt": "2026-12-09T17:00:31.3795984+00:00"
-  },
-  {
-    "Tokens": [
-      "israel",
-      "eisenkot",
-      "expands",
-      "coalition",
-      "ahead",
-      "vote",
-      "deal",
-      "agreed",
-      "ultra",
-      "orthodox",
-      "party",
-      "set",
-      "oust",
-      "netanyahu",
-      "sealing"
-    ],
-    "SentAt": "2026-12-09T17:00:31.3796323+00:00"
-  },
-  {
-    "Tokens": [
-      "houthi",
-      "attack",
-      "riyadh",
-      "kingdom",
-      "tower",
-      "wounds",
-      "13",
-      "houthis",
-      "hit",
-      "saudi",
-      "arabia",
-      "landmark",
-      "latest"
-    ],
-    "SentAt": "2026-12-09T17:00:31.3796479+00:00"
-  },
-  {
-    "Tokens": [
-      "israel",
-      "knesset",
-      "repeals",
-      "netanyahu",
-      "backed",
-      "law",
-      "judicial",
-      "appointments",
-      "parliament",
-      "key",
-      "parts",
-      "overhaul"
-    ],
-    "SentAt": "2026-12-09T17:00:31.3796631+00:00"
-  },
-  {
-    "Tokens": [
-      "man",
-      "charged",
-      "spying",
-      "government",
-      "staff",
-      "iran",
-      "uk",
-      "foreign",
-      "office"
-    ],
-    "SentAt": "2026-12-09T17:00:31.3796775+00:00"
-  },
-  {
-    "Tokens": [
-      "hezbollah",
-      "supporters",
-      "block",
-      "roads",
-      "latest",
-      "protest",
-      "protests",
-      "lebanon",
-      "intensify",
-      "standoff",
-      "government"
-    ],
-    "SentAt": "2026-12-09T17:00:31.3796904+00:00"
-  },
-  {
-    "Tokens": [
-      "iran",
-      "highly",
-      "likely",
-      "behind",
-      "cyberattack",
-      "hitting",
-      "industrial",
-      "devices",
-      "uk",
-      "cyber",
-      "attack",
-      "firm",
-      "security",
-      "minister"
-    ],
-    "SentAt": "2026-12-09T17:00:31.3797076+00:00"
-  },
-  {
-    "Tokens": [
       "colombian",
       "president",
       "his",
@@ -1057,5 +916,131 @@
       "summit"
     ],
     "SentAt": "2026-12-16T14:36:17.1522687+00:00"
+  },
+  {
+    "Tokens": [
+      "four",
+      "un",
+      "peacekeepers",
+      "killed",
+      "israeli",
+      "artillery",
+      "southern",
+      "syria",
+      "agency",
+      "israel",
+      "inadvertently",
+      "kills",
+      "strike",
+      "fire",
+      "military",
+      "hit",
+      "post",
+      "killing"
+    ],
+    "SentAt": "2026-12-17T10:05:36.9943832+00:00"
+  },
+  {
+    "Tokens": [
+      "trump",
+      "vetoes",
+      "epstein",
+      "files",
+      "bill",
+      "minutes",
+      "before",
+      "deadline",
+      "watch",
+      "moment",
+      "veto",
+      "comes",
+      "what",
+      "happens",
+      "next",
+      "midnight"
+    ],
+    "SentAt": "2026-12-17T10:05:36.9944675+00:00"
+  },
+  {
+    "Tokens": [
+      "philippines",
+      "votes",
+      "impeach",
+      "vice",
+      "president",
+      "sara",
+      "duterte",
+      "philippine",
+      "convicted",
+      "impeachment",
+      "vote",
+      "senate",
+      "trial"
+    ],
+    "SentAt": "2026-12-17T10:05:36.9945007+00:00"
+  },
+  {
+    "Tokens": [
+      "nigeria",
+      "hit",
+      "nationwide",
+      "blackout",
+      "power",
+      "grid",
+      "collapse",
+      "national",
+      "collapses",
+      "triggering"
+    ],
+    "SentAt": "2026-12-17T10:05:36.9945158+00:00"
+  },
+  {
+    "Tokens": [
+      "india",
+      "eu",
+      "sign",
+      "mother",
+      "all",
+      "deals",
+      "trump",
+      "reshapes",
+      "global",
+      "trade"
+    ],
+    "SentAt": "2026-12-17T10:05:36.9945269+00:00"
+  },
+  {
+    "Tokens": [
+      "academics",
+      "political",
+      "leaders",
+      "warn",
+      "against",
+      "escalating",
+      "violence",
+      "ahead",
+      "2027",
+      "polls",
+      "nigeria",
+      "warnings",
+      "about"
+    ],
+    "SentAt": "2026-12-17T10:05:36.9945421+00:00"
+  },
+  {
+    "Tokens": [
+      "iran",
+      "foreign",
+      "minister",
+      "visits",
+      "three",
+      "african",
+      "countries",
+      "seeks",
+      "closer",
+      "ties",
+      "nigeria"
+    ],
+    "SentAt": "2026-12-17T10:05:36.9945531+00:00"
   }
 ]
