@@ -1,160 +1,6 @@
 [
   {
     "Tokens": [
-      "colombian",
-      "president",
-      "his",
-      "helicopter",
-      "targeted",
-      "drone",
-      "attack",
-      "killed",
-      "woman",
-      "chopper",
-      "strike",
-      "colombia",
-      "he"
-    ],
-    "SentAt": "2026-12-10T18:33:24.4784477+00:00"
-  },
-  {
-    "Tokens": [
-      "navi",
-      "pillay",
-      "receives",
-      "2026",
-      "nobel",
-      "peace",
-      "prize",
-      "human",
-      "rights",
-      "work",
-      "laureate",
-      "condemns",
-      "sanctions",
-      "replay",
-      "african",
-      "judge",
-      "oslo"
-    ],
-    "SentAt": "2026-12-10T18:33:24.4785406+00:00"
-  },
-  {
-    "Tokens": [
-      "what",
-      "can",
-      "germany",
-      "far",
-      "right",
-      "afd",
-      "do",
-      "power",
-      "east",
-      "now",
-      "has",
-      "state",
-      "government",
-      "next",
-      "win",
-      "rattles",
-      "europe"
-    ],
-    "SentAt": "2026-12-10T18:33:24.4785677+00:00"
-  },
-  {
-    "Tokens": [
-      "gap",
-      "being",
-      "filled",
-      "canada",
-      "carney",
-      "launch",
-      "foreign",
-      "spy",
-      "service",
-      "will",
-      "create",
-      "first",
-      "agency"
-    ],
-    "SentAt": "2026-12-10T18:33:24.4785875+00:00"
-  },
-  {
-    "Tokens": [
-      "read",
-      "gadi",
-      "eisenkot",
-      "speech",
-      "israel",
-      "parliament",
-      "who",
-      "proposed",
-      "government"
-    ],
-    "SentAt": "2026-12-10T18:33:24.4785995+00:00"
-  },
-  {
-    "Tokens": [
-      "eisenkot",
-      "pledges",
-      "heal",
-      "wounds",
-      "israel",
-      "vote",
-      "government",
-      "could",
-      "oust",
-      "netanyahu",
-      "live",
-      "updates",
-      "makes",
-      "case",
-      "parliament",
-      "before"
-    ],
-    "SentAt": "2026-12-10T18:33:24.4786641+00:00"
-  },
-  {
-    "Tokens": [
-      "putin",
-      "touts",
-      "nuclear",
-      "arsenal",
-      "during",
-      "marathon",
-      "year",
-      "end",
-      "press",
-      "conference",
-      "boasts",
-      "about",
-      "russia",
-      "position",
-      "ukraine",
-      "news"
-    ],
-    "SentAt": "2026-12-10T18:33:24.4786843+00:00"
-  },
-  {
-    "Tokens": [
-      "ginette",
-      "kolinka",
-      "prominent",
-      "french",
-      "holocaust",
-      "survivor",
-      "dies",
-      "101",
-      "france",
-      "among",
-      "last",
-      "auschwitz",
-      "survivors"
-    ],
-    "SentAt": "2026-12-10T18:33:24.4786953+00:00"
-  },
-  {
-    "Tokens": [
       "scene",
       "kyiv",
       "car",
@@ -1042,5 +888,122 @@
       "nigeria"
     ],
     "SentAt": "2026-12-17T10:05:36.9945531+00:00"
+  },
+  {
+    "Tokens": [
+      "board",
+      "peace",
+      "cairo",
+      "sign",
+      "deal",
+      "train",
+      "gaza",
+      "police",
+      "force",
+      "egypt",
+      "trump"
+    ],
+    "SentAt": "2026-12-18T09:50:35.4416133+00:00"
+  },
+  {
+    "Tokens": [
+      "trump",
+      "he",
+      "has",
+      "nothing",
+      "hide",
+      "congress",
+      "overrides",
+      "epstein",
+      "files",
+      "veto",
+      "us",
+      "bill"
+    ],
+    "SentAt": "2026-12-18T09:50:35.4416792+00:00"
+  },
+  {
+    "Tokens": [
+      "ukraine",
+      "strikes",
+      "russian",
+      "bridge",
+      "crimea",
+      "moscow",
+      "installed",
+      "official",
+      "live",
+      "attacks",
+      "russia"
+    ],
+    "SentAt": "2026-12-18T09:50:35.4416958+00:00"
+  },
+  {
+    "Tokens": [
+      "elizabeth",
+      "holmes",
+      "seeks",
+      "overturn",
+      "fraud",
+      "conviction",
+      "saying",
+      "evidence",
+      "concealed",
+      "vacate",
+      "alleging",
+      "prosecutors"
+    ],
+    "SentAt": "2026-12-18T09:50:35.4417065+00:00"
+  },
+  {
+    "Tokens": [
+      "real",
+      "madrid",
+      "advance",
+      "copa",
+      "del",
+      "rey",
+      "last",
+      "16",
+      "vinicius",
+      "jr",
+      "strikes",
+      "spain",
+      "beat",
+      "\u00E1vila",
+      "reach"
+    ],
+    "SentAt": "2026-12-18T09:50:35.4417231+00:00"
+  },
+  {
+    "Tokens": [
+      "explainer",
+      "why",
+      "nigeria",
+      "ranked",
+      "second",
+      "global",
+      "conflict",
+      "index"
+    ],
+    "SentAt": "2026-12-18T09:50:35.4417315+00:00"
+  },
+  {
+    "Tokens": [
+      "icc",
+      "seeks",
+      "arrest",
+      "two",
+      "venezuelan",
+      "officials",
+      "crimes",
+      "against",
+      "humanity",
+      "unseals",
+      "warrants",
+      "top",
+      "security"
+    ],
+    "SentAt": "2026-12-18T09:50:35.4417441+00:00"
   }
 ]
