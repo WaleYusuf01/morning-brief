@@ -1,138 +1,6 @@
 [
   {
     "Tokens": [
-      "scene",
-      "kyiv",
-      "car",
-      "bomb",
-      "attack",
-      "killed",
-      "ukrainian",
-      "military",
-      "chiefs",
-      "al",
-      "jazeera",
-      "reports",
-      "suspected",
-      "general",
-      "among",
-      "people",
-      "explosion",
-      "first",
-      "unnerves",
-      "ukraine",
-      "capital"
-    ],
-    "SentAt": "2026-12-11T19:50:18.4286072+00:00"
-  },
-  {
-    "Tokens": [
-      "buyer",
-      "princess",
-      "diana",
-      "8m",
-      "revenge",
-      "dress",
-      "revealed",
-      "iconic",
-      "sold",
-      "nearly",
-      "million",
-      "auction"
-    ],
-    "SentAt": "2026-12-11T19:50:18.4286643+00:00"
-  },
-  {
-    "Tokens": [
-      "guggenheim",
-      "abu",
-      "dhabi",
-      "opens",
-      "casting",
-      "light",
-      "global",
-      "pop",
-      "art",
-      "more",
-      "than",
-      "landmark"
-    ],
-    "SentAt": "2026-12-11T19:50:18.4286734+00:00"
-  },
-  {
-    "Tokens": [
-      "what",
-      "know",
-      "about",
-      "us",
-      "ban",
-      "popular",
-      "hemp",
-      "products",
-      "blockade",
-      "cuba"
-    ],
-    "SentAt": "2026-12-11T19:50:18.4286841+00:00"
-  },
-  {
-    "Tokens": [
-      "russian",
-      "strikes",
-      "zaporizhzhia",
-      "buses",
-      "kill",
-      "25",
-      "ukrainian",
-      "general",
-      "killed",
-      "kyiv",
-      "happened",
-      "war",
-      "ukraine",
-      "insane",
-      "savage",
-      "least"
-    ],
-    "SentAt": "2026-12-11T19:50:18.4286997+00:00"
-  },
-  {
-    "Tokens": [
-      "dr",
-      "congo",
-      "ebola",
-      "cases",
-      "top",
-      "13",
-      "000",
-      "insecurity",
-      "plagues",
-      "affected",
-      "areas",
-      "kinshasa",
-      "worst",
-      "outbreak",
-      "surpasses",
-      "confirmed"
-    ],
-    "SentAt": "2026-12-11T19:50:18.4287102+00:00"
-  },
-  {
-    "Tokens": [
-      "era",
-      "israel",
-      "netanyahu",
-      "ousted",
-      "prime",
-      "minister",
-      "gadi",
-      "eisenkot",
-      "replaces",
-      "benjamin"
-    ],
-    "SentAt": "2026-12-11T19:50:18.4287214+00:00"
-  },
-  {
-    "Tokens": [
       "least",
       "11",
       "dead",
@@ -1005,5 +873,129 @@
       "security"
     ],
     "SentAt": "2026-12-18T09:50:35.4417441+00:00"
+  },
+  {
+    "Tokens": [
+      "trump",
+      "threatens",
+      "pull",
+      "us",
+      "troops",
+      "south",
+      "korea",
+      "trade",
+      "deficit",
+      "tells",
+      "korean",
+      "president",
+      "will",
+      "pulled",
+      "unless",
+      "reduced"
+    ],
+    "SentAt": "2026-12-19T09:25:34.7767606+00:00"
+  },
+  {
+    "Tokens": [
+      "chinese",
+      "premiere",
+      "dune",
+      "part",
+      "three",
+      "cancelled",
+      "first",
+      "showings",
+      "china",
+      "reportedly",
+      "dalai",
+      "lama",
+      "comment"
+    ],
+    "SentAt": "2026-12-19T09:25:34.7769008+00:00"
+  },
+  {
+    "Tokens": [
+      "us",
+      "thousands",
+      "somali",
+      "refugees",
+      "could",
+      "deported",
+      "face",
+      "deportation",
+      "under",
+      "plans"
+    ],
+    "SentAt": "2026-12-19T09:25:34.776918+00:00"
+  },
+  {
+    "Tokens": [
+      "rubio",
+      "clears",
+      "way",
+      "deport",
+      "somali",
+      "refugees",
+      "without",
+      "permanent",
+      "residence",
+      "somalis",
+      "can",
+      "deported"
+    ],
+    "SentAt": "2026-12-19T09:25:34.7769374+00:00"
+  },
+  {
+    "Tokens": [
+      "japan",
+      "approves",
+      "major",
+      "defence",
+      "spending",
+      "boost",
+      "response",
+      "strong",
+      "sense",
+      "crisis",
+      "overhauls",
+      "strategy",
+      "citing"
+    ],
+    "SentAt": "2026-12-19T09:25:34.7769627+00:00"
+  },
+  {
+    "Tokens": [
+      "us",
+      "soldier",
+      "who",
+      "bet",
+      "400k",
+      "maduro",
+      "capture",
+      "found",
+      "guilty",
+      "wire",
+      "fraud",
+      "400",
+      "000",
+      "ouster"
+    ],
+    "SentAt": "2026-12-19T09:25:34.7769811+00:00"
+  },
+  {
+    "Tokens": [
+      "luigi",
+      "mangione",
+      "sentenced",
+      "more",
+      "than",
+      "35",
+      "years",
+      "prison",
+      "killing",
+      "healthcare",
+      "ceo"
+    ],
+    "SentAt": "2026-12-19T09:25:34.7769986+00:00"
   }
 ]
