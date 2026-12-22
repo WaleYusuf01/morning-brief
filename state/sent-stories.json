@@ -2,154 +2,6 @@
   {
     "Tokens": [
       "russia",
-      "confirms",
-      "christmas",
-      "year",
-      "ceasefires",
-      "ukraine",
-      "russian",
-      "ceasefire",
-      "holidays",
-      "three",
-      "holiday"
-    ],
-    "SentAt": "2026-12-14T19:39:01.7035941+00:00"
-  },
-  {
-    "Tokens": [
-      "israel",
-      "cabinet",
-      "approves",
-      "inquiry",
-      "october",
-      "2023",
-      "attack",
-      "government",
-      "official",
-      "oct",
-      "attacks"
-    ],
-    "SentAt": "2026-12-14T19:39:01.7037275+00:00"
-  },
-  {
-    "Tokens": [
-      "china",
-      "earthquake",
-      "kills",
-      "61",
-      "rescuers",
-      "search",
-      "survivors",
-      "freezing",
-      "weather",
-      "least",
-      "62",
-      "race",
-      "find",
-      "sub",
-      "zero",
-      "temperatures",
-      "strong",
-      "northwest",
-      "largely",
-      "complete",
-      "their"
-    ],
-    "SentAt": "2026-12-14T19:39:01.70376+00:00"
-  },
-  {
-    "Tokens": [
-      "least",
-      "62",
-      "killed",
-      "strong",
-      "earthquake",
-      "china",
-      "northwest",
-      "kills",
-      "injures",
-      "129",
-      "freezing"
-    ],
-    "SentAt": "2026-12-14T19:39:01.7037834+00:00"
-  },
-  {
-    "Tokens": [
-      "g20",
-      "live",
-      "updates",
-      "putin",
-      "denies",
-      "ukraine",
-      "invasion",
-      "remote",
-      "remarks",
-      "trump",
-      "hosts",
-      "world",
-      "leaders",
-      "florida",
-      "russian"
-    ],
-    "SentAt": "2026-12-14T19:39:01.7038062+00:00"
-  },
-  {
-    "Tokens": [
-      "what",
-      "know",
-      "g20",
-      "summit",
-      "kicks",
-      "off",
-      "trump",
-      "doral",
-      "resort",
-      "africa",
-      "stake",
-      "controversial"
-    ],
-    "SentAt": "2026-12-14T19:39:01.7038202+00:00"
-  },
-  {
-    "Tokens": [
-      "serbians",
-      "return",
-      "devastated",
-      "homes",
-      "collect",
-      "belongings",
-      "deadly",
-      "factory",
-      "blasts",
-      "serbia",
-      "bari\u0107",
-      "residents",
-      "explosions"
-    ],
-    "SentAt": "2026-12-14T19:39:01.7038475+00:00"
-  },
-  {
-    "Tokens": [
-      "nigeria",
-      "world",
-      "second",
-      "deadliest",
-      "conflict",
-      "nation",
-      "ukraine",
-      "report",
-      "ranks",
-      "country",
-      "jihadist",
-      "violence",
-      "banditry",
-      "persist"
-    ],
-    "SentAt": "2026-12-14T19:39:01.7038659+00:00"
-  },
-  {
-    "Tokens": [
-      "russia",
       "ukraine",
       "begin",
       "largest",
@@ -1006,5 +858,139 @@
       "scandal"
     ],
     "SentAt": "2026-12-21T10:52:59.8075957+00:00"
+  },
+  {
+    "Tokens": [
+      "un",
+      "security",
+      "council",
+      "backs",
+      "interim",
+      "secretary",
+      "general",
+      "picks",
+      "chief",
+      "top",
+      "official",
+      "pollard",
+      "guyana",
+      "catherine",
+      "recommends",
+      "deadlock",
+      "guterres",
+      "successor"
+    ],
+    "SentAt": "2026-12-22T10:29:25.915454+00:00"
+  },
+  {
+    "Tokens": [
+      "spacex",
+      "successfully",
+      "catches",
+      "booster",
+      "starship",
+      "rocket",
+      "launch",
+      "part",
+      "one",
+      "double",
+      "catch",
+      "launches",
+      "world",
+      "largest"
+    ],
+    "SentAt": "2026-12-22T10:29:25.9155266+00:00"
+  },
+  {
+    "Tokens": [
+      "who",
+      "catherine",
+      "pollard",
+      "interim",
+      "un",
+      "chief",
+      "what",
+      "happens",
+      "next",
+      "security",
+      "council",
+      "recommends",
+      "picks",
+      "top",
+      "official"
+    ],
+    "SentAt": "2026-12-22T10:29:25.9155482+00:00"
+  },
+  {
+    "Tokens": [
+      "nigeria",
+      "shuts",
+      "border",
+      "crossings",
+      "influx",
+      "arabs",
+      "expelled",
+      "niger",
+      "borders",
+      "suspected",
+      "terrorists",
+      "exploitation",
+      "migrant"
+    ],
+    "SentAt": "2026-12-22T10:29:25.9155592+00:00"
+  },
+  {
+    "Tokens": [
+      "famine",
+      "hit",
+      "several",
+      "areas",
+      "south",
+      "sudan",
+      "imminently",
+      "experts",
+      "warn",
+      "projected",
+      "three",
+      "march"
+    ],
+    "SentAt": "2026-12-22T10:29:25.9155746+00:00"
+  },
+  {
+    "Tokens": [
+      "trump",
+      "meet",
+      "israel",
+      "eisenkot",
+      "florida",
+      "what",
+      "expect",
+      "gadi",
+      "first",
+      "time",
+      "seeking",
+      "reset",
+      "ties",
+      "netanyahu"
+    ],
+    "SentAt": "2026-12-22T10:29:25.9155915+00:00"
+  },
+  {
+    "Tokens": [
+      "greenland",
+      "pm",
+      "he",
+      "feared",
+      "maduro",
+      "style",
+      "us",
+      "military",
+      "capture",
+      "plan",
+      "made",
+      "case",
+      "seized"
+    ],
+    "SentAt": "2026-12-22T10:29:25.9155994+00:00"
   }
 ]
