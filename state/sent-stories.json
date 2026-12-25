@@ -1,123 +1,6 @@
 [
   {
     "Tokens": [
-      "board",
-      "peace",
-      "cairo",
-      "sign",
-      "deal",
-      "train",
-      "gaza",
-      "police",
-      "force",
-      "egypt",
-      "trump"
-    ],
-    "SentAt": "2026-12-18T09:50:35.4416133+00:00"
-  },
-  {
-    "Tokens": [
-      "trump",
-      "he",
-      "has",
-      "nothing",
-      "hide",
-      "congress",
-      "overrides",
-      "epstein",
-      "files",
-      "veto",
-      "us",
-      "bill"
-    ],
-    "SentAt": "2026-12-18T09:50:35.4416792+00:00"
-  },
-  {
-    "Tokens": [
-      "ukraine",
-      "strikes",
-      "russian",
-      "bridge",
-      "crimea",
-      "moscow",
-      "installed",
-      "official",
-      "live",
-      "attacks",
-      "russia"
-    ],
-    "SentAt": "2026-12-18T09:50:35.4416958+00:00"
-  },
-  {
-    "Tokens": [
-      "elizabeth",
-      "holmes",
-      "seeks",
-      "overturn",
-      "fraud",
-      "conviction",
-      "saying",
-      "evidence",
-      "concealed",
-      "vacate",
-      "alleging",
-      "prosecutors"
-    ],
-    "SentAt": "2026-12-18T09:50:35.4417065+00:00"
-  },
-  {
-    "Tokens": [
-      "real",
-      "madrid",
-      "advance",
-      "copa",
-      "del",
-      "rey",
-      "last",
-      "16",
-      "vinicius",
-      "jr",
-      "strikes",
-      "spain",
-      "beat",
-      "\u00E1vila",
-      "reach"
-    ],
-    "SentAt": "2026-12-18T09:50:35.4417231+00:00"
-  },
-  {
-    "Tokens": [
-      "explainer",
-      "why",
-      "nigeria",
-      "ranked",
-      "second",
-      "global",
-      "conflict",
-      "index"
-    ],
-    "SentAt": "2026-12-18T09:50:35.4417315+00:00"
-  },
-  {
-    "Tokens": [
-      "icc",
-      "seeks",
-      "arrest",
-      "two",
-      "venezuelan",
-      "officials",
-      "crimes",
-      "against",
-      "humanity",
-      "unseals",
-      "warrants",
-      "top",
-      "security"
-    ],
-    "SentAt": "2026-12-18T09:50:35.4417441+00:00"
-  },
-  {
-    "Tokens": [
       "trump",
       "threatens",
       "pull",
@@ -946,5 +829,120 @@
       "people"
     ],
     "SentAt": "2026-12-24T10:40:35.942042+00:00"
+  },
+  {
+    "Tokens": [
+      "pope",
+      "prays",
+      "peace",
+      "christmas",
+      "ukraine",
+      "russia",
+      "truce",
+      "holds",
+      "ukrainian",
+      "soldier",
+      "mostly",
+      "so",
+      "far"
+    ],
+    "SentAt": "2026-12-25T10:48:16.4589662+00:00"
+  },
+  {
+    "Tokens": [
+      "pope",
+      "leo",
+      "xiv",
+      "calls",
+      "peace",
+      "around",
+      "world",
+      "christmas",
+      "mass",
+      "during",
+      "eve"
+    ],
+    "SentAt": "2026-12-25T10:48:16.4590801+00:00"
+  },
+  {
+    "Tokens": [
+      "trump",
+      "welcomes",
+      "russia",
+      "ukraine",
+      "christmas",
+      "ceasefire",
+      "accuse",
+      "each",
+      "other",
+      "violating"
+    ],
+    "SentAt": "2026-12-25T10:48:16.4590903+00:00"
+  },
+  {
+    "Tokens": [
+      "sale",
+      "meta",
+      "smart",
+      "glasses",
+      "banned",
+      "netherlands",
+      "dutch",
+      "court",
+      "bans",
+      "personal",
+      "privacy",
+      "concerns"
+    ],
+    "SentAt": "2026-12-25T10:48:16.4591067+00:00"
+  },
+  {
+    "Tokens": [
+      "least",
+      "19",
+      "people",
+      "killed",
+      "suicide",
+      "bombing",
+      "pakistan",
+      "funeral",
+      "kills",
+      "21"
+    ],
+    "SentAt": "2026-12-25T10:48:16.459117+00:00"
+  },
+  {
+    "Tokens": [
+      "peru",
+      "landslide",
+      "death",
+      "toll",
+      "jumps",
+      "rescue",
+      "efforts",
+      "continue",
+      "climbs",
+      "64",
+      "operations"
+    ],
+    "SentAt": "2026-12-25T10:48:16.4591349+00:00"
+  },
+  {
+    "Tokens": [
+      "why",
+      "sheikh",
+      "hasina",
+      "vow",
+      "return",
+      "dividing",
+      "bangladesh",
+      "tightens",
+      "security",
+      "exiled",
+      "former",
+      "leader",
+      "vows"
+    ],
+    "SentAt": "2026-12-25T10:48:16.4591505+00:00"
   }
 ]
