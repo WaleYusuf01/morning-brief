@@ -1,130 +1,6 @@
 [
   {
     "Tokens": [
-      "trump",
-      "threatens",
-      "pull",
-      "us",
-      "troops",
-      "south",
-      "korea",
-      "trade",
-      "deficit",
-      "tells",
-      "korean",
-      "president",
-      "will",
-      "pulled",
-      "unless",
-      "reduced"
-    ],
-    "SentAt": "2026-12-19T09:25:34.7767606+00:00"
-  },
-  {
-    "Tokens": [
-      "chinese",
-      "premiere",
-      "dune",
-      "part",
-      "three",
-      "cancelled",
-      "first",
-      "showings",
-      "china",
-      "reportedly",
-      "dalai",
-      "lama",
-      "comment"
-    ],
-    "SentAt": "2026-12-19T09:25:34.7769008+00:00"
-  },
-  {
-    "Tokens": [
-      "us",
-      "thousands",
-      "somali",
-      "refugees",
-      "could",
-      "deported",
-      "face",
-      "deportation",
-      "under",
-      "plans"
-    ],
-    "SentAt": "2026-12-19T09:25:34.776918+00:00"
-  },
-  {
-    "Tokens": [
-      "rubio",
-      "clears",
-      "way",
-      "deport",
-      "somali",
-      "refugees",
-      "without",
-      "permanent",
-      "residence",
-      "somalis",
-      "can",
-      "deported"
-    ],
-    "SentAt": "2026-12-19T09:25:34.7769374+00:00"
-  },
-  {
-    "Tokens": [
-      "japan",
-      "approves",
-      "major",
-      "defence",
-      "spending",
-      "boost",
-      "response",
-      "strong",
-      "sense",
-      "crisis",
-      "overhauls",
-      "strategy",
-      "citing"
-    ],
-    "SentAt": "2026-12-19T09:25:34.7769627+00:00"
-  },
-  {
-    "Tokens": [
-      "us",
-      "soldier",
-      "who",
-      "bet",
-      "400k",
-      "maduro",
-      "capture",
-      "found",
-      "guilty",
-      "wire",
-      "fraud",
-      "400",
-      "000",
-      "ouster"
-    ],
-    "SentAt": "2026-12-19T09:25:34.7769811+00:00"
-  },
-  {
-    "Tokens": [
-      "luigi",
-      "mangione",
-      "sentenced",
-      "more",
-      "than",
-      "35",
-      "years",
-      "prison",
-      "killing",
-      "healthcare",
-      "ceo"
-    ],
-    "SentAt": "2026-12-19T09:25:34.7769986+00:00"
-  },
-  {
-    "Tokens": [
       "us",
       "strike",
       "alleged",
@@ -944,5 +820,146 @@
       "vows"
     ],
     "SentAt": "2026-12-25T10:48:16.4591505+00:00"
+  },
+  {
+    "Tokens": [
+      "kyiv",
+      "attacked",
+      "missiles",
+      "christmas",
+      "ceasefire",
+      "ends",
+      "russia",
+      "attacks",
+      "mayor",
+      "hit",
+      "shortly",
+      "hits",
+      "truce"
+    ],
+    "SentAt": "2026-12-26T10:18:09.6836333+00:00"
+  },
+  {
+    "Tokens": [
+      "boko",
+      "haram",
+      "kills",
+      "56",
+      "chad",
+      "soldiers",
+      "near",
+      "niger",
+      "border",
+      "army",
+      "killed",
+      "attack",
+      "chadian",
+      "surge",
+      "jihadist",
+      "violence"
+    ],
+    "SentAt": "2026-12-26T10:18:09.6837675+00:00"
+  },
+  {
+    "Tokens": [
+      "least",
+      "14",
+      "elderly",
+      "killed",
+      "retirement",
+      "home",
+      "fire",
+      "southern",
+      "brazil",
+      "people",
+      "die"
+    ],
+    "SentAt": "2026-12-26T10:18:09.6837938+00:00"
+  },
+  {
+    "Tokens": [
+      "russia",
+      "resumes",
+      "strikes",
+      "across",
+      "ukraine",
+      "ceasefire",
+      "ends",
+      "accusations",
+      "breaches",
+      "no",
+      "major"
+    ],
+    "SentAt": "2026-12-26T10:18:09.6838078+00:00"
+  },
+  {
+    "Tokens": [
+      "ecuador",
+      "landslides",
+      "kill",
+      "least",
+      "17",
+      "mudslide",
+      "death",
+      "toll",
+      "peru",
+      "climbs",
+      "70",
+      "rises",
+      "73",
+      "el",
+      "nino",
+      "linked"
+    ],
+    "SentAt": "2026-12-26T10:18:09.6838297+00:00"
+  },
+  {
+    "Tokens": [
+      "al",
+      "jazeera",
+      "network",
+      "banned",
+      "operating",
+      "pakistan",
+      "shuts",
+      "down",
+      "islamabad",
+      "bureau"
+    ],
+    "SentAt": "2026-12-26T10:18:09.6838825+00:00"
+  },
+  {
+    "Tokens": [
+      "ecuador",
+      "landslides",
+      "triggered",
+      "heavy",
+      "rain",
+      "leave",
+      "17",
+      "dead",
+      "least",
+      "el",
+      "nino",
+      "linked",
+      "floods"
+    ],
+    "SentAt": "2026-12-26T10:18:09.6838924+00:00"
+  },
+  {
+    "Tokens": [
+      "stampede",
+      "christmas",
+      "charity",
+      "event",
+      "nigeria",
+      "kills",
+      "least",
+      "19",
+      "killed",
+      "during",
+      "day"
+    ],
+    "SentAt": "2026-12-26T10:18:09.6839052+00:00"
   }
 ]
