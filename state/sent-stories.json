@@ -1,158 +1,6 @@
 [
   {
     "Tokens": [
-      "china",
-      "confirms",
-      "three",
-      "mers",
-      "cases",
-      "who",
-      "first",
-      "virus",
-      "since",
-      "2015",
-      "including",
-      "one",
-      "death",
-      "more",
-      "than",
-      "decade"
-    ],
-    "SentAt": "2026-12-21T10:52:59.8072262+00:00"
-  },
-  {
-    "Tokens": [
-      "four",
-      "seasons",
-      "singer",
-      "frankie",
-      "valli",
-      "dies",
-      "aged",
-      "92",
-      "frontman",
-      "inspiration",
-      "behind",
-      "jersey",
-      "boys",
-      "lead",
-      "passes",
-      "away",
-      "crooner",
-      "famous",
-      "falsetto",
-      "dead"
-    ],
-    "SentAt": "2026-12-21T10:52:59.8073823+00:00"
-  },
-  {
-    "Tokens": [
-      "tens",
-      "thousands",
-      "hezbollah",
-      "supporters",
-      "stage",
-      "mass",
-      "protest",
-      "central",
-      "beirut",
-      "stand",
-      "off",
-      "lebanese",
-      "government",
-      "stream",
-      "anti"
-    ],
-    "SentAt": "2026-12-21T10:52:59.807424+00:00"
-  },
-  {
-    "Tokens": [
-      "ukraine",
-      "strikes",
-      "putin",
-      "crimean",
-      "bridge",
-      "halted",
-      "rail",
-      "traffic",
-      "launches",
-      "key"
-    ],
-    "SentAt": "2026-12-21T10:52:59.8074361+00:00"
-  },
-  {
-    "Tokens": [
-      "burundi",
-      "dismisses",
-      "rebel",
-      "claims",
-      "drone",
-      "attacks",
-      "eastern",
-      "dr",
-      "congo",
-      "denies",
-      "allegations"
-    ],
-    "SentAt": "2026-12-21T10:52:59.8074559+00:00"
-  },
-  {
-    "Tokens": [
-      "death",
-      "toll",
-      "rises",
-      "19",
-      "ecuador",
-      "floods",
-      "linked",
-      "el",
-      "nino",
-      "ni\u00F1o",
-      "related",
-      "flood",
-      "more",
-      "than",
-      "doubles"
-    ],
-    "SentAt": "2026-12-21T10:52:59.8075566+00:00"
-  },
-  {
-    "Tokens": [
-      "copper",
-      "mine",
-      "chile",
-      "still",
-      "spilling",
-      "contaminated",
-      "water",
-      "river",
-      "extremely",
-      "serious",
-      "anglo",
-      "american",
-      "official"
-    ],
-    "SentAt": "2026-12-21T10:52:59.8075803+00:00"
-  },
-  {
-    "Tokens": [
-      "us",
-      "senate",
-      "passes",
-      "export",
-      "control",
-      "bill",
-      "nvidia",
-      "concerns",
-      "ai",
-      "chip",
-      "wake",
-      "scandal"
-    ],
-    "SentAt": "2026-12-21T10:52:59.8075957+00:00"
-  },
-  {
-    "Tokens": [
       "un",
       "security",
       "council",
@@ -939,5 +787,155 @@
       "rapper"
     ],
     "SentAt": "2026-12-27T10:30:35.0447553+00:00"
+  },
+  {
+    "Tokens": [
+      "launches",
+      "strikes",
+      "against",
+      "cuba",
+      "trump",
+      "announces",
+      "lawmakers",
+      "warn",
+      "military",
+      "action",
+      "us",
+      "precision",
+      "strike",
+      "launched"
+    ],
+    "SentAt": "2026-12-28T11:52:04.5373403+00:00"
+  },
+  {
+    "Tokens": [
+      "trump",
+      "refuses",
+      "sign",
+      "ai",
+      "chip",
+      "export",
+      "bill",
+      "he",
+      "calls",
+      "taiwan",
+      "part",
+      "china",
+      "will",
+      "not",
+      "puts",
+      "tight",
+      "limits",
+      "exports",
+      "rejects",
+      "erroneous",
+      "remarks",
+      "tightening",
+      "restrictions"
+    ],
+    "SentAt": "2026-12-28T11:52:04.5374305+00:00"
+  },
+  {
+    "Tokens": [
+      "ousted",
+      "pm",
+      "sheikh",
+      "hasina",
+      "vows",
+      "try",
+      "again",
+      "failed",
+      "attempt",
+      "return",
+      "bangladesh",
+      "arrives",
+      "india",
+      "border",
+      "ex",
+      "plans",
+      "exile",
+      "despite",
+      "death",
+      "sentence"
+    ],
+    "SentAt": "2026-12-28T11:52:04.5374625+00:00"
+  },
+  {
+    "Tokens": [
+      "serbia",
+      "student",
+      "led",
+      "movement",
+      "declares",
+      "victory",
+      "presidential",
+      "election",
+      "political",
+      "newcomer",
+      "sai\u010Di\u0107",
+      "candidate",
+      "radomir",
+      "saicic",
+      "inside",
+      "reshaping"
+    ],
+    "SentAt": "2026-12-28T11:52:04.537511+00:00"
+  },
+  {
+    "Tokens": [
+      "world",
+      "reacts",
+      "us",
+      "military",
+      "attack",
+      "cuba",
+      "ambassador",
+      "qatar",
+      "strongly",
+      "condemns",
+      "lawmakers",
+      "warn",
+      "against",
+      "action",
+      "fears",
+      "grow"
+    ],
+    "SentAt": "2026-12-28T11:52:04.5375348+00:00"
+  },
+  {
+    "Tokens": [
+      "kremlin",
+      "condemns",
+      "us",
+      "strike",
+      "cuba",
+      "calling",
+      "unprovoked",
+      "launches",
+      "against",
+      "trump",
+      "live",
+      "strikes",
+      "blatant",
+      "aggression"
+    ],
+    "SentAt": "2026-12-28T11:52:04.5375585+00:00"
+  },
+  {
+    "Tokens": [
+      "bay",
+      "pigs",
+      "havana",
+      "air",
+      "strikes",
+      "timeline",
+      "us",
+      "cuba",
+      "tensions",
+      "will",
+      "respond",
+      "militarily"
+    ],
+    "SentAt": "2026-12-28T11:52:04.537571+00:00"
   }
 ]
