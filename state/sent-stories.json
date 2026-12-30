@@ -1,145 +1,6 @@
 [
   {
     "Tokens": [
-      "no",
-      "immediate",
-      "plan",
-      "further",
-      "military",
-      "action",
-      "iran",
-      "trump",
-      "eisenkot",
-      "meeting",
-      "meets",
-      "israel",
-      "he",
-      "has",
-      "first",
-      "private",
-      "prime",
-      "minister",
-      "gadi",
-      "happened",
-      "have",
-      "against",
-      "strikes"
-    ],
-    "SentAt": "2026-12-23T10:25:53.0933637+00:00"
-  },
-  {
-    "Tokens": [
-      "russian",
-      "strikes",
-      "kill",
-      "least",
-      "10",
-      "ukraine",
-      "eve",
-      "christmas",
-      "ceasefire",
-      "deadly",
-      "hit",
-      "ahead",
-      "attacks",
-      "people",
-      "before",
-      "truce"
-    ],
-    "SentAt": "2026-12-23T10:25:53.0934983+00:00"
-  },
-  {
-    "Tokens": [
-      "clint",
-      "eastwood",
-      "oscar",
-      "winning",
-      "hollywood",
-      "director",
-      "dies",
-      "aged",
-      "96",
-      "dead",
-      "colossus",
-      "american",
-      "cinema",
-      "eight",
-      "decades",
-      "politics",
-      "star"
-    ],
-    "SentAt": "2026-12-23T10:25:53.0935429+00:00"
-  },
-  {
-    "Tokens": [
-      "did",
-      "trump",
-      "eisenkot",
-      "strike",
-      "chord",
-      "iran",
-      "war",
-      "first",
-      "meeting",
-      "holds",
-      "face"
-    ],
-    "SentAt": "2026-12-23T10:25:53.0935576+00:00"
-  },
-  {
-    "Tokens": [
-      "uk",
-      "calls",
-      "release",
-      "jimmy",
-      "lai",
-      "pro",
-      "democracy",
-      "activist",
-      "taken",
-      "hospital",
-      "hong",
-      "kong",
-      "renews",
-      "following",
-      "reports",
-      "hospitalisation"
-    ],
-    "SentAt": "2026-12-23T10:25:53.0935754+00:00"
-  },
-  {
-    "Tokens": [
-      "hezbollah",
-      "supporters",
-      "step",
-      "up",
-      "protests",
-      "block",
-      "many",
-      "roads",
-      "lebanon",
-      "beirut",
-      "escalated",
-      "anti",
-      "government"
-    ],
-    "SentAt": "2026-12-23T10:25:53.0935899+00:00"
-  },
-  {
-    "Tokens": [
-      "anti",
-      "eisenkot",
-      "government",
-      "protests",
-      "israel",
-      "what",
-      "know",
-      "about"
-    ],
-    "SentAt": "2026-12-23T10:25:53.0936016+00:00"
-  },
-  {
-    "Tokens": [
       "us",
       "china",
       "agree",
@@ -941,5 +802,156 @@
       "nigeria"
     ],
     "SentAt": "2026-12-29T11:19:17.9901213+00:00"
+  },
+  {
+    "Tokens": [
+      "trump",
+      "us",
+      "talking",
+      "cuba",
+      "daily",
+      "basis",
+      "strikes",
+      "live",
+      "rubio",
+      "holding",
+      "talks",
+      "cuban",
+      "leaders",
+      "faces",
+      "backlash",
+      "donald",
+      "defends",
+      "summit"
+    ],
+    "SentAt": "2026-12-30T10:56:38.1868156+00:00"
+  },
+  {
+    "Tokens": [
+      "11",
+      "year",
+      "old",
+      "boy",
+      "becomes",
+      "buddhist",
+      "leader",
+      "mongolia",
+      "china",
+      "issues",
+      "warning",
+      "eleven",
+      "top",
+      "names",
+      "highest",
+      "enthrones",
+      "spiritual",
+      "drawing",
+      "criticism"
+    ],
+    "SentAt": "2026-12-30T10:56:38.1869324+00:00"
+  },
+  {
+    "Tokens": [
+      "us",
+      "isolated",
+      "un",
+      "security",
+      "council",
+      "members",
+      "condemn",
+      "attack",
+      "cuba",
+      "trade",
+      "verbal",
+      "blows",
+      "tense",
+      "meeting",
+      "happened",
+      "warns",
+      "strikes",
+      "threaten",
+      "regional",
+      "defends"
+    ],
+    "SentAt": "2026-12-30T10:56:38.1869598+00:00"
+  },
+  {
+    "Tokens": [
+      "amsterdam",
+      "protesters",
+      "condemn",
+      "us",
+      "military",
+      "strikes",
+      "cuba",
+      "replay",
+      "un",
+      "chief",
+      "urges",
+      "end",
+      "action"
+    ],
+    "SentAt": "2026-12-30T10:56:38.186978+00:00"
+  },
+  {
+    "Tokens": [
+      "trump",
+      "having",
+      "extremely",
+      "good",
+      "talks",
+      "cuba",
+      "live",
+      "washington"
+    ],
+    "SentAt": "2026-12-30T10:56:38.1869887+00:00"
+  },
+  {
+    "Tokens": [
+      "dune",
+      "show",
+      "china",
+      "premiere",
+      "cancelled",
+      "dalai",
+      "lama",
+      "row",
+      "part",
+      "three",
+      "gets",
+      "release",
+      "despite",
+      "remarks"
+    ],
+    "SentAt": "2026-12-30T10:56:38.187003+00:00"
+  },
+  {
+    "Tokens": [
+      "troops",
+      "arrest",
+      "two",
+      "suspects",
+      "killing",
+      "17",
+      "year",
+      "old",
+      "plateau",
+      "nigeria"
+    ],
+    "SentAt": "2026-12-30T10:56:38.1870113+00:00"
+  },
+  {
+    "Tokens": [
+      "zamfara",
+      "attack",
+      "tinubu",
+      "orders",
+      "security",
+      "agencies",
+      "intensify",
+      "operations",
+      "nigeria"
+    ],
+    "SentAt": "2026-12-30T10:56:38.1870233+00:00"
   }
 ]
