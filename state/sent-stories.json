@@ -1,159 +1,6 @@
 [
   {
     "Tokens": [
-      "us",
-      "china",
-      "agree",
-      "extend",
-      "trade",
-      "truce",
-      "six",
-      "months",
-      "another",
-      "their",
-      "freezing",
-      "tariffs",
-      "until",
-      "july"
-    ],
-    "SentAt": "2026-12-24T10:40:35.9418223+00:00"
-  },
-  {
-    "Tokens": [
-      "musk",
-      "spacex",
-      "restricted",
-      "starlink",
-      "ukraine",
-      "drone",
-      "use",
-      "slowed",
-      "unauthorized",
-      "offers",
-      "details",
-      "why",
-      "unauthorised"
-    ],
-    "SentAt": "2026-12-24T10:40:35.94194+00:00"
-  },
-  {
-    "Tokens": [
-      "two",
-      "day",
-      "christmas",
-      "ceasefire",
-      "between",
-      "ukraine",
-      "russia",
-      "force",
-      "heavy",
-      "bombardment",
-      "begin",
-      "deadly",
-      "strikes",
-      "zelenskyy",
-      "calls",
-      "week"
-    ],
-    "SentAt": "2026-12-24T10:40:35.9419629+00:00"
-  },
-  {
-    "Tokens": [
-      "ukraine",
-      "russia",
-      "christmas",
-      "ceasefire",
-      "takes",
-      "effect",
-      "despite",
-      "deadly",
-      "parting",
-      "shot",
-      "kyiv",
-      "calls",
-      "extended",
-      "truce",
-      "europe",
-      "live",
-      "war",
-      "weary"
-    ],
-    "SentAt": "2026-12-24T10:40:35.9419857+00:00"
-  },
-  {
-    "Tokens": [
-      "should",
-      "easier",
-      "women",
-      "have",
-      "more",
-      "babies",
-      "minister",
-      "uk",
-      "politics",
-      "live",
-      "japanese",
-      "patriotic",
-      "mission"
-    ],
-    "SentAt": "2026-12-24T10:40:35.9420028+00:00"
-  },
-  {
-    "Tokens": [
-      "2027",
-      "what",
-      "inec",
-      "must",
-      "put",
-      "place",
-      "free",
-      "fair",
-      "credible",
-      "poll",
-      "wahab",
-      "kunle",
-      "shittu",
-      "nigeria"
-    ],
-    "SentAt": "2026-12-24T10:40:35.9420166+00:00"
-  },
-  {
-    "Tokens": [
-      "why",
-      "find",
-      "little",
-      "comfort",
-      "christmas",
-      "truce",
-      "ukraine",
-      "russia",
-      "attacks",
-      "ahead"
-    ],
-    "SentAt": "2026-12-24T10:40:35.9420297+00:00"
-  },
-  {
-    "Tokens": [
-      "singapore",
-      "bus",
-      "driver",
-      "shot",
-      "dead",
-      "police",
-      "dramatic",
-      "expressway",
-      "chase",
-      "fatally",
-      "shoot",
-      "rampage",
-      "injures",
-      "21",
-      "people"
-    ],
-    "SentAt": "2026-12-24T10:40:35.942042+00:00"
-  },
-  {
-    "Tokens": [
       "pope",
       "prays",
       "peace",
@@ -953,5 +800,172 @@
       "nigeria"
     ],
     "SentAt": "2026-12-30T10:56:38.1870233+00:00"
+  },
+  {
+    "Tokens": [
+      "year",
+      "ceasefire",
+      "between",
+      "russia",
+      "ukraine",
+      "takes",
+      "effect",
+      "appears",
+      "holding",
+      "swap",
+      "prisoners",
+      "hold",
+      "begin",
+      "deadly",
+      "strikes",
+      "enter",
+      "day",
+      "set",
+      "more",
+      "350",
+      "pows",
+      "each",
+      "ahead",
+      "brief"
+    ],
+    "SentAt": "2026-12-31T11:16:28.8068337+00:00"
+  },
+  {
+    "Tokens": [
+      "bus",
+      "crash",
+      "eastern",
+      "turkiye",
+      "kills",
+      "least",
+      "23",
+      "people",
+      "injures",
+      "25",
+      "tour",
+      "cliff",
+      "tourists",
+      "turkey"
+    ],
+    "SentAt": "2026-12-31T11:16:28.8068927+00:00"
+  },
+  {
+    "Tokens": [
+      "trump",
+      "having",
+      "extremely",
+      "good",
+      "talks",
+      "cuba",
+      "signals",
+      "between",
+      "rubio",
+      "unnamed",
+      "cuban",
+      "officials",
+      "hails",
+      "mar",
+      "lago",
+      "dinner"
+    ],
+    "SentAt": "2026-12-31T11:16:28.8069217+00:00"
+  },
+  {
+    "Tokens": [
+      "least",
+      "28",
+      "dead",
+      "dozens",
+      "missing",
+      "avalanche",
+      "buries",
+      "kashmir",
+      "village",
+      "live",
+      "people",
+      "hits",
+      "india",
+      "administered",
+      "feared"
+    ],
+    "SentAt": "2026-12-31T11:16:28.8069407+00:00"
+  },
+  {
+    "Tokens": [
+      "al",
+      "jazeera",
+      "cameraman",
+      "killed",
+      "drone",
+      "strike",
+      "hotel",
+      "sudan",
+      "journalist",
+      "remembering",
+      "25",
+      "fallen",
+      "colleagues",
+      "mourns",
+      "eltayib",
+      "hassan"
+    ],
+    "SentAt": "2026-12-31T11:16:28.8069539+00:00"
+  },
+  {
+    "Tokens": [
+      "uk",
+      "woman",
+      "trafficked",
+      "epstein",
+      "ranch",
+      "mexico",
+      "investigation",
+      "alleges",
+      "allegedly",
+      "report"
+    ],
+    "SentAt": "2026-12-31T11:16:28.8069652+00:00"
+  },
+  {
+    "Tokens": [
+      "california",
+      "rose",
+      "parade",
+      "postponed",
+      "first",
+      "time",
+      "ever",
+      "relentless",
+      "storm",
+      "potentially",
+      "life",
+      "threatening",
+      "hit",
+      "southern"
+    ],
+    "SentAt": "2026-12-31T11:16:28.8069797+00:00"
+  },
+  {
+    "Tokens": [
+      "watch",
+      "ground",
+      "cuba",
+      "us",
+      "strikes",
+      "what",
+      "reasons",
+      "leaders",
+      "giving",
+      "south",
+      "africans",
+      "voice",
+      "solidarity",
+      "legal",
+      "experts",
+      "say",
+      "may",
+      "unconstitutional"
+    ],
+    "SentAt": "2026-12-31T11:16:28.8069967+00:00"
   }
 ]
