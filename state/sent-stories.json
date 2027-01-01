@@ -1,121 +1,6 @@
 [
   {
     "Tokens": [
-      "pope",
-      "prays",
-      "peace",
-      "christmas",
-      "ukraine",
-      "russia",
-      "truce",
-      "holds",
-      "ukrainian",
-      "soldier",
-      "mostly",
-      "so",
-      "far"
-    ],
-    "SentAt": "2026-12-25T10:48:16.4589662+00:00"
-  },
-  {
-    "Tokens": [
-      "pope",
-      "leo",
-      "xiv",
-      "calls",
-      "peace",
-      "around",
-      "world",
-      "christmas",
-      "mass",
-      "during",
-      "eve"
-    ],
-    "SentAt": "2026-12-25T10:48:16.4590801+00:00"
-  },
-  {
-    "Tokens": [
-      "trump",
-      "welcomes",
-      "russia",
-      "ukraine",
-      "christmas",
-      "ceasefire",
-      "accuse",
-      "each",
-      "other",
-      "violating"
-    ],
-    "SentAt": "2026-12-25T10:48:16.4590903+00:00"
-  },
-  {
-    "Tokens": [
-      "sale",
-      "meta",
-      "smart",
-      "glasses",
-      "banned",
-      "netherlands",
-      "dutch",
-      "court",
-      "bans",
-      "personal",
-      "privacy",
-      "concerns"
-    ],
-    "SentAt": "2026-12-25T10:48:16.4591067+00:00"
-  },
-  {
-    "Tokens": [
-      "least",
-      "19",
-      "people",
-      "killed",
-      "suicide",
-      "bombing",
-      "pakistan",
-      "funeral",
-      "kills",
-      "21"
-    ],
-    "SentAt": "2026-12-25T10:48:16.459117+00:00"
-  },
-  {
-    "Tokens": [
-      "peru",
-      "landslide",
-      "death",
-      "toll",
-      "jumps",
-      "rescue",
-      "efforts",
-      "continue",
-      "climbs",
-      "64",
-      "operations"
-    ],
-    "SentAt": "2026-12-25T10:48:16.4591349+00:00"
-  },
-  {
-    "Tokens": [
-      "why",
-      "sheikh",
-      "hasina",
-      "vow",
-      "return",
-      "dividing",
-      "bangladesh",
-      "tightens",
-      "security",
-      "exiled",
-      "former",
-      "leader",
-      "vows"
-    ],
-    "SentAt": "2026-12-25T10:48:16.4591505+00:00"
-  },
-  {
-    "Tokens": [
       "kyiv",
       "attacked",
       "missiles",
@@ -967,5 +852,134 @@
       "unconstitutional"
     ],
     "SentAt": "2026-12-31T11:16:28.8069967+00:00"
+  },
+  {
+    "Tokens": [
+      "trump",
+      "reignites",
+      "trade",
+      "war",
+      "raising",
+      "tariffs",
+      "canadian",
+      "cars",
+      "auto",
+      "parts",
+      "raises",
+      "us",
+      "canada",
+      "escalation",
+      "35",
+      "reigniting"
+    ],
+    "SentAt": "2027-01-01T11:25:47.8291041+00:00"
+  },
+  {
+    "Tokens": [
+      "russia",
+      "ukraine",
+      "exchange",
+      "more",
+      "prisoners",
+      "year",
+      "ceasefire",
+      "holds",
+      "despite",
+      "claims",
+      "violations",
+      "swap",
+      "takes",
+      "hold",
+      "starts",
+      "hundreds",
+      "first",
+      "day"
+    ],
+    "SentAt": "2027-01-01T11:25:47.8291569+00:00"
+  },
+  {
+    "Tokens": [
+      "ukraine",
+      "reports",
+      "six",
+      "civilians",
+      "killed",
+      "during",
+      "year",
+      "truce",
+      "russia",
+      "live",
+      "mark",
+      "appears",
+      "hold"
+    ],
+    "SentAt": "2027-01-01T11:25:47.8291705+00:00"
+  },
+  {
+    "Tokens": [
+      "ra\u00FAl",
+      "castro",
+      "cuba",
+      "will",
+      "overcome",
+      "obstacles",
+      "trump",
+      "castros",
+      "could",
+      "leave",
+      "country",
+      "raul",
+      "can",
+      "warns"
+    ],
+    "SentAt": "2027-01-01T11:25:47.8292076+00:00"
+  },
+  {
+    "Tokens": [
+      "havana",
+      "cuba",
+      "edge",
+      "fears",
+      "another",
+      "us",
+      "attack",
+      "releases",
+      "dissident",
+      "arrested",
+      "shortly",
+      "base"
+    ],
+    "SentAt": "2027-01-01T11:25:47.8292157+00:00"
+  },
+  {
+    "Tokens": [
+      "photos",
+      "world",
+      "welcomes",
+      "2027",
+      "fireworks",
+      "music",
+      "tradition",
+      "ushers",
+      "festivities"
+    ],
+    "SentAt": "2027-01-01T11:25:47.8292306+00:00"
+  },
+  {
+    "Tokens": [
+      "actor",
+      "kiefer",
+      "sutherland",
+      "facing",
+      "charges",
+      "alleged",
+      "assault",
+      "uber",
+      "driver",
+      "charged",
+      "three",
+      "misdemeanors"
+    ],
+    "SentAt": "2027-01-01T11:25:47.8292407+00:00"
   }
 ]
