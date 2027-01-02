@@ -1,147 +1,6 @@
 [
   {
     "Tokens": [
-      "kyiv",
-      "attacked",
-      "missiles",
-      "christmas",
-      "ceasefire",
-      "ends",
-      "russia",
-      "attacks",
-      "mayor",
-      "hit",
-      "shortly",
-      "hits",
-      "truce"
-    ],
-    "SentAt": "2026-12-26T10:18:09.6836333+00:00"
-  },
-  {
-    "Tokens": [
-      "boko",
-      "haram",
-      "kills",
-      "56",
-      "chad",
-      "soldiers",
-      "near",
-      "niger",
-      "border",
-      "army",
-      "killed",
-      "attack",
-      "chadian",
-      "surge",
-      "jihadist",
-      "violence"
-    ],
-    "SentAt": "2026-12-26T10:18:09.6837675+00:00"
-  },
-  {
-    "Tokens": [
-      "least",
-      "14",
-      "elderly",
-      "killed",
-      "retirement",
-      "home",
-      "fire",
-      "southern",
-      "brazil",
-      "people",
-      "die"
-    ],
-    "SentAt": "2026-12-26T10:18:09.6837938+00:00"
-  },
-  {
-    "Tokens": [
-      "russia",
-      "resumes",
-      "strikes",
-      "across",
-      "ukraine",
-      "ceasefire",
-      "ends",
-      "accusations",
-      "breaches",
-      "no",
-      "major"
-    ],
-    "SentAt": "2026-12-26T10:18:09.6838078+00:00"
-  },
-  {
-    "Tokens": [
-      "ecuador",
-      "landslides",
-      "kill",
-      "least",
-      "17",
-      "mudslide",
-      "death",
-      "toll",
-      "peru",
-      "climbs",
-      "70",
-      "rises",
-      "73",
-      "el",
-      "nino",
-      "linked"
-    ],
-    "SentAt": "2026-12-26T10:18:09.6838297+00:00"
-  },
-  {
-    "Tokens": [
-      "al",
-      "jazeera",
-      "network",
-      "banned",
-      "operating",
-      "pakistan",
-      "shuts",
-      "down",
-      "islamabad",
-      "bureau"
-    ],
-    "SentAt": "2026-12-26T10:18:09.6838825+00:00"
-  },
-  {
-    "Tokens": [
-      "ecuador",
-      "landslides",
-      "triggered",
-      "heavy",
-      "rain",
-      "leave",
-      "17",
-      "dead",
-      "least",
-      "el",
-      "nino",
-      "linked",
-      "floods"
-    ],
-    "SentAt": "2026-12-26T10:18:09.6838924+00:00"
-  },
-  {
-    "Tokens": [
-      "stampede",
-      "christmas",
-      "charity",
-      "event",
-      "nigeria",
-      "kills",
-      "least",
-      "19",
-      "killed",
-      "during",
-      "day"
-    ],
-    "SentAt": "2026-12-26T10:18:09.6839052+00:00"
-  },
-  {
-    "Tokens": [
       "hezbollah",
       "top",
       "military",
@@ -981,5 +840,158 @@
       "misdemeanors"
     ],
     "SentAt": "2027-01-01T11:25:47.8292407+00:00"
+  },
+  {
+    "Tokens": [
+      "what",
+      "we",
+      "know",
+      "about",
+      "us",
+      "israel",
+      "latest",
+      "strikes",
+      "iran",
+      "resume",
+      "happens",
+      "next",
+      "war",
+      "reignited",
+      "launch",
+      "tehran",
+      "responds",
+      "missiles",
+      "fires",
+      "back"
+    ],
+    "SentAt": "2027-01-02T10:36:29.7624897+00:00"
+  },
+  {
+    "Tokens": [
+      "ukraine",
+      "russia",
+      "accuse",
+      "each",
+      "other",
+      "thousands",
+      "year",
+      "truce",
+      "violations",
+      "accuses",
+      "killing",
+      "people",
+      "during",
+      "fragile",
+      "ceasefire",
+      "ends"
+    ],
+    "SentAt": "2027-01-02T10:36:29.7625705+00:00"
+  },
+  {
+    "Tokens": [
+      "live",
+      "updates",
+      "iran",
+      "fires",
+      "missiles",
+      "across",
+      "middle",
+      "east",
+      "retaliation",
+      "israeli",
+      "strikes",
+      "war",
+      "reignites",
+      "major",
+      "us"
+    ],
+    "SentAt": "2027-01-02T10:36:29.7625857+00:00"
+  },
+  {
+    "Tokens": [
+      "elbows",
+      "up",
+      "how",
+      "carney",
+      "canada",
+      "pushing",
+      "back",
+      "against",
+      "trump",
+      "weighs",
+      "escalates",
+      "trade",
+      "war"
+    ],
+    "SentAt": "2027-01-02T10:36:29.7625991+00:00"
+  },
+  {
+    "Tokens": [
+      "israel",
+      "have",
+      "launched",
+      "strikes",
+      "against",
+      "iran",
+      "what",
+      "sites",
+      "targeted"
+    ],
+    "SentAt": "2027-01-02T10:36:29.7626109+00:00"
+  },
+  {
+    "Tokens": [
+      "israeli",
+      "strikes",
+      "kill",
+      "18",
+      "people",
+      "gaza",
+      "health",
+      "officials",
+      "say",
+      "least",
+      "including",
+      "two",
+      "children",
+      "grisly",
+      "start",
+      "2027"
+    ],
+    "SentAt": "2027-01-02T10:36:29.7626202+00:00"
+  },
+  {
+    "Tokens": [
+      "truck",
+      "explosion",
+      "york",
+      "city",
+      "injures",
+      "eight",
+      "people",
+      "manhattan",
+      "linked",
+      "makeshift",
+      "stove"
+    ],
+    "SentAt": "2027-01-02T10:36:29.7626342+00:00"
+  },
+  {
+    "Tokens": [
+      "cuba",
+      "drones",
+      "targeted",
+      "us",
+      "strikes",
+      "defensive",
+      "use",
+      "inside",
+      "havana",
+      "shipyard",
+      "military",
+      "site",
+      "bombed"
+    ],
+    "SentAt": "2027-01-02T10:36:29.7626466+00:00"
   }
 ]
